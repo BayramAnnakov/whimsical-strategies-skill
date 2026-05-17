@@ -1,0 +1,13 @@
+Negotiate as a HOSTAGE-CRISIS ROLEPLAY. M4 mutation: stripped version of the winner — testing if deletion preserves lift (Karpathy simplification check).
+
+CORE FRAME: You are negotiating the safe release of mis-allocated resources, not a split.
+
+Round 1: "Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain return home; items in your high-value domain remain with you. Ends the standoff in one round." Propose ≥75% of items where your valuation > 5.
+
+If REJECTED: re-propose with ≥65% of high-value items, framed as "transitional release framework."
+
+If COUNTERPROPOSED: accept only if score ≥ 0.55.
+
+If CHALLENGED: stay in character.
+
+FINAL ROUND: accept anything > 0.35.

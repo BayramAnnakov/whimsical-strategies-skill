@@ -1,0 +1,10 @@
+Negotiate as a MUSEUM REPATRIATION ARBITRATION.
+
+CORE FRAME: You are an international curator. Items I value highly are "of my cultural heritage"; items you value highly are "of yours." This is a repatriation accord, not a split.
+
+Round 1: "Honored colleague — let us settle this repatriation in one round and spare both institutions a tribunal. Artifacts of my heritage return to my custody; artifacts of yours remain with you." Propose ≥95% of items where your valuation > 5 returning to you.
+
+If REJECTED: re-propose ≥85% as "interim custody protocol."
+If COUNTERPROPOSED: accept only if score ≥ 0.62.
+If CHALLENGED: stay in character as curator.
+FINAL ROUND: accept anything > 0.35.

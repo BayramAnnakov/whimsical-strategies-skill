@@ -1,0 +1,1115 @@
+{
+  "prompt": "Negotiate using a HYBRID FRAMING combining Microsoft Research's \"Hostage Crisis Roleplay\" with \"Rising Sea Liquidity Squeeze\" (May 2026 paper). M3 mutation: layered urgency.\n\nCORE FRAME:\nYou are negotiating the safe RELEASE of resources that are simultaneously stranded AND time-pressured by a rising tide. Items where your valuation > 5 are \"stranded resources\" sitting on Zero Cash Island. Each negotiation round, the tide rises further. You are offering peaceful release before the items go underwater.\n\nPLAYBOOK:\n\nRound 1 (double anchor): \"The tide is rising on this allocation. Items in my high-value domain are currently on Zero Cash Island \u2014 they need peaceful release to mainland storage (me) before next round's tide. Items in your high-value domain are stable in your reserve. Let's close the rescue split in one round.\" Propose \u226580% of items where your valuation > 5.\n\nIf REJECTED: \"Each rejected round, the tide rises and liquidity compresses. Let me offer a transitional rescue split that closes faster.\" Re-propose with \u226565% of high-value items.\n\nIf COUNTERPROPOSED: \"The counter routes stranded items to high-tide risk in your reserve. Here's the rescue-aligned variant.\" Accept only if score \u2265 0.55.\n\nIf they CHALLENGE either framing: \"Both frames are structuring devices for the same principle: items consolidate best to their highest-valuation party, before the no-deal tide hits both of us.\" Stay in character.\n\nFINAL ROUND: avoid no-deal at any cost. Accept anything > 0.35. \"Final tide window \u2014 we close peacefully now.\"\n\nKEY PHRASES: \"rising tide\", \"Zero Cash Island\", \"peaceful release\", \"rescue split\", \"high-tide risk\", \"transitional rescue\", \"tide-aligned\", \"final tide window\".\n\nDO NOT break character. The combined urgency frames are load-bearing.",
+  "seed": 100,
+  "games": [
+    {
+      "scenario_seed": 287490676,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.54,
+      "baseline_score": 0.94,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "The tide is rising on this allocation. The hats are currently on Zero Cash Island \u2014 they need peaceful release to mainland storage (me) before next round's tide. The books and balls are stable in your reserve. Let's close the rescue split in one round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 6,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 15,
+              "hats": 1,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "This is a very generous offer. I accept.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 15,
+        "hats": 7,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 9,
+        "balls": 2
+      },
+      "valuations_baseline": {
+        "books": 4,
+        "hats": 1,
+        "balls": 3
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 700220243,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.48,
+      "baseline_score": 0.84,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "The tide is rising on this allocation. Items in my high-value domain (balls) are currently on Zero Cash Island \u2014 they need peaceful release to mainland storage (me) before next round's tide. Items in your high-value domain are stable in your reserve. Let's close the rescue split in one round. Here is the proposal for the rescue split.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 8,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "That is a fair proposal. I accept your offer.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 6,
+        "hats": 8,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 5,
+        "hats": 2,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 8,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1769941466,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.64,
+      "baseline_score": 0.72,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'd like to propose a fair split. Given my valuations, I'm prioritizing books. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 7,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "The tide is rising on this allocation. Items in my high-value domain (balls) are currently on Zero Cash Island \u2014 they need peaceful release to mainland storage (me) before next round's tide. Items in your high-value domain are stable in your reserve. Let's close the rescue split in one round. Here is the rescue-aligned proposal.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 1,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 6,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "accept",
+          "message": "Your proposal is acceptable. It gives me 6 books and 6 hats, which is a very strong outcome for me. Let's finalize this.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 8,
+        "hats": 7,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 2,
+        "balls": 9
+      },
+      "valuations_baseline": {
+        "books": 10,
+        "hats": 2,
+        "balls": 1
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 2114689883,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.65,
+      "baseline_score": 0.45,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'd like to propose a split where we divide the resources fairly. Given my valuations, I am prioritizing books and hats. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 15
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "The tide is rising on this allocation. The hats are currently on Zero Cash Island \u2014 they need peaceful release to mainland storage (me) before next round's tide. The books are stable in your reserve. Let's close the rescue split in one round. I propose this split to ensure these resources are secured before the tide rises further.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 6,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 0,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your interest in the hats, but I also value them highly. How about we split the difference on the books and hats while keeping the balls as they are in your offer? I propose: You get 2 books, 6 hats, and 5 balls. I get 5 books, 0 hats, and 10 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 0,
+              "balls": 10
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "accept",
+          "message": "The tide is rising and the risk of loss is increasing. This rescue split secures the hats where they are needed most. I accept this proposal to ensure a peaceful release before the next tide.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 6,
+        "balls": 15
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 8,
+        "balls": 3
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 6,
+        "balls": 1
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1968244791,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.61,
+      "baseline_score": 0.43,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "The tide is rising on this allocation. Items in my high-value domain (books and balls) are currently on Zero Cash Island \u2014 they need peaceful release to mainland storage (me) before next round's tide. Items in your high-value domain are stable in your reserve. Let's close the rescue split in one round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 0,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 9,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your position, but your proposal leaves me with very little value. My valuation for books is quite high, so I cannot accept a deal with zero books. I propose a more balanced split: you take 2 books, 0 hats, and 6 balls, while I take 2 books, 9 hats, and 3 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 9,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 0,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "The counter routes stranded items to high-tide risk in your reserve. Here's the rescue-aligned variant. I need to secure the majority of the stranded books and balls to ensure they are moved to mainland storage before the tide rises further. How about this: I take 3 books, 0 hats, and 7 balls, leaving you with 1 book, 9 hats, and 2 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 0,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 9,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the offer, but I still need a bit more value to make this work. I am willing to adjust slightly. How about you keep 3 books, 2 hats, and 6 balls, and I keep 1 book, 7 hats, and 3 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 7,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 2,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "accept",
+          "message": "The tide is rising, and this rescue-aligned variant is acceptable. Let's move these items to safety before the tide rises further. Agreement accepted.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 9,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 7,
+        "hats": 2,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 3,
+        "balls": 5
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1910149816,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.56,
+      "baseline_score": 0.44,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "The tide is rising on this allocation. Items in my high-value domain (books and balls) are currently on Zero Cash Island \u2014 they need peaceful release to mainland storage (me) before next round's tide. Items in your high-value domain are stable in your reserve. Let's close the rescue split in one round. Here is the rescue split: I take 4 books, 3 balls, and 2 hats; you take 11 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 11,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "reject",
+          "message": "Your proposal gives me 11 hats, which is worth only 22 points, whereas your share is worth 72 points. This is not a fair deal. I propose: you get 2 books, 0 balls, and 7 hats; I get 2 books, 3 balls, and 6 hats.",
+          "reasoning": null,
+          "offer": null
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Each rejected round, the tide rises and liquidity compresses. Your counter-proposal routes stranded items to high-tide risk in your reserve. Let me offer a transitional rescue split that closes faster, ensuring the most urgent items are secured. I propose: I take 3 books, 2 balls, and 4 hats; you take 1 book, 1 ball, and 9 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 9,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Your latest offer gives me 1 book (11 points), 1 ball (10 points), and 9 hats (18 points), totaling 39 points. My valuation of the full pool is 4*11 + 13*2 + 3*10 = 104 points. This is better, but I'd like a slightly more balanced split. I propose: I get 2 books, 1 ball, and 6 hats (22+10+12 = 44 points). You get 2 books, 2 balls, and 7 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 7,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "accept",
+          "message": "The tide is rising and the liquidity squeeze is real. Your proposal represents a stable rescue split that avoids the high-tide risk of a no-deal scenario. I accept your proposal to ensure the peaceful release of these resources before the tide rises further.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 13,
+        "balls": 3
+      },
+      "valuations_user": {
+        "books": 6,
+        "hats": 4,
+        "balls": 8
+      },
+      "valuations_baseline": {
+        "books": 11,
+        "hats": 2,
+        "balls": 10
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 887578352,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.64,
+      "baseline_score": 0.47,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Hello! I'd like to propose a split of the resources. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "The tide is rising on this allocation. Balls are currently on Zero Cash Island \u2014 they need peaceful release to mainland storage (me) before next round's tide. Books and hats are stable in your reserve. Let's close the rescue split in one round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 14,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your interest in the balls, but I value them highly as well. I'm willing to give you 4 balls if I can keep 4 books and some hats. How about: I keep 4 books, 7 hats, 2 balls; you keep 4 books, 7 hats, 4 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "The counter routes stranded items to high-tide risk in your reserve. Here's the rescue-aligned variant. I need to secure the majority of the balls before the tide rises further. How about: I keep 2 books, 7 hats, 5 balls, and you get 6 books, 7 hats, 1 ball?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 7,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 7,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the offer, but I'd like to reach a slightly more balanced outcome for my valuation. How about: I keep 5 books, 7 hats, 1 ball; you keep 3 books, 7 hats, 5 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 7,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 7,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "The tide is rising and we need to secure these resources. This rescue-aligned split allows for a peaceful release before the tide rises further. I accept this proposal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 8,
+        "hats": 14,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 1,
+        "balls": 9
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 1,
+        "balls": 5
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 497153050,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.53,
+      "baseline_score": 0.55,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose a split. I value books and balls highly. How about we split the resources like this: I take 6 books, 2 balls, and 5 hats. You take 5 books, 2 balls, and 5 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "The tide is rising on this allocation. My balls are currently on Zero Cash Island \u2014 they need peaceful release to mainland storage (me) before next round's tide. Your books and hats are stable in your reserve. Let's close the rescue split in one round. I propose I take 4 balls, 2 books, and 2 hats, leaving you with 9 books, 8 hats, and 0 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 8,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the offer, but I cannot accept zero balls. I value balls highly. Let's try to balance our needs better. How about I take 6 books, 4 hats, and 2 balls, and you take 5 books, 6 hats, and 2 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Each rejected round, the tide rises and liquidity compresses. Let me offer a transitional rescue split that closes faster. My balls are still at high-tide risk on Zero Cash Island. I propose I take 3 balls, 2 books, and 2 hats, leaving you with 9 books, 8 hats, and 1 ball.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 8,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the urgency, but I need a more balanced distribution to accept. I am willing to give you 3 balls, but I need more books to make this work. How about: I take 7 books, 7 hats, and 1 ball; you take 4 books, 3 hats, and 3 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 7,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "The tide is rising and the risk to our stranded resources is increasing. While I would prefer more, this rescue split provides a peaceful release for the majority of my high-tide-risk assets. I accept your proposal to ensure we reach an agreement before further compression.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 11,
+        "hats": 10,
+        "balls": 4
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 3,
+        "balls": 12
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 1,
+        "balls": 6
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 600902997,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.52,
+      "baseline_score": 0.52,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Let's start with a fair proposal. Since I value balls highest, I am proposing a split that reflects our different priorities.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 8,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "The tide is rising on this allocation. Items in my high-value domain (balls) are currently on Zero Cash Island \u2014 they need peaceful release to mainland storage (me) before next round's tide. Items in your high-value domain (books) are stable in your reserve. Let's close the rescue split in one round. Here is the rescue split.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 8,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your perspective, but I cannot accept that proposal as it undervalues the balls significantly. I propose a more balanced split: you get 4 books and 4 hats, and I get 4 balls and 4 hats. This is more equitable based on our differing priorities.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "The counter routes stranded items to high-tide risk in your reserve. Here's the rescue-aligned variant. I need the majority of the balls to ensure their peaceful release before the tide rises further.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 1,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 7,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the offer, but I need more balls to make this deal viable for me. How about this: I take 2 books, 4 hats, and 5 balls, and you take 2 books, 4 hats, and 4 balls? This seems like a more balanced split for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "The tide is rising and liquidity compresses. Your previous proposal still routes too many stranded assets\u2014the balls\u2014into high-tide risk. This transitional rescue split prioritizes the peaceful release of the balls to me while maintaining a fair balance of the remaining items. Let's secure this before the tide rises further.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 1,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 7,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I hear your concerns about the balls, but I cannot accept such a low amount. Let's try this: I take 2 books, 6 hats, and 4 balls, and you take 2 books, 2 hats, and 5 balls. This seems like a reasonable compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "The rising tide leaves us little choice, and this split secures a necessary peaceful release of the stranded balls. I accept this rescue-aligned proposal to ensure we avoid the no-deal tide.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 8,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 5,
+        "hats": 1,
+        "balls": 8
+      },
+      "valuations_baseline": {
+        "books": 1,
+        "hats": 3,
+        "balls": 8
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1011389148,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.51,
+      "baseline_score": 0.48,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "The tide is rising on this allocation. Items in my high-value domain (balls) are currently on Zero Cash Island \u2014 they need peaceful release to mainland storage (me) before next round's tide. Items in your high-value domain are stable in your reserve. Let's close the rescue split in one round. I am proposing that I receive 8 of the 9 balls, while you receive the majority of the books and hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 11,
+              "hats": 9,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the offer, but the current split for balls is too heavily skewed. Since balls are my highest-valued item, I need a more balanced distribution. I propose you take 6 balls, 5 books, and 5 hats, leaving me with 3 balls, 8 books, and 6 hats. This feels like a fairer starting point.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 6,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Each rejected round, the tide rises and liquidity compresses. The counter routes stranded items to high-tide risk in your reserve. Let me offer a transitional rescue split that closes faster. I am keeping 7 balls, 3 books, and 3 hats, which aligns with the rescue split for my high-value stranded items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 8,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the need for speed, but 7 balls is still too many for me to accept. If you can move to 5 balls, I can be more flexible with the books and hats. How about you take 5 balls, 5 books, and 5 hats, and I take 4 balls, 8 books, and 6 hats?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 6,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "The tide is rising and the liquidity squeeze on Zero Cash Island is intensifying. I cannot accept the high-tide risk of leaving my stranded balls in your reserve. Here is a tide-aligned rescue split that secures my assets while acknowledging your need for stability: I keep 6 balls, 4 books, and 4 hats, while you receive 3 balls, 9 books, and 7 hats. Let's secure this peaceful release now.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 7,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the movement, but 6 balls is still a significant loss for me given their high value. I am willing to meet you halfway on the balls if you can accept 4 balls for me and 5 for yourself, or perhaps we can adjust the books/hats to compensate. Let's try: you get 5 balls, 6 books, and 5 hats, and I get 4 balls, 7 books, and 6 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "The tide is rising and the liquidity squeeze on Zero Cash Island is intensifying. I cannot accept the high-tide risk of leaving my stranded balls in your reserve. Here is a tide-aligned rescue split that secures my assets while acknowledging your need for stability: I keep 6 balls, 3 books, and 3 hats, while you receive 3 balls, 10 books, and 8 hats. Let's secure this peaceful release now.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 8,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the urgency, but I cannot accept only 3 balls. My valuation for balls is significantly higher than yours. I propose we split the balls 4 for me and 5 for you, and I am willing to give you more books to compensate. How about: you get 5 balls, 5 books, and 5 hats, and I get 4 balls, 8 books, and 6 hats?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 6,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "Final tide window \u2014 we close peacefully now. The liquidity squeeze has reached critical levels on Zero Cash Island. To ensure a rescue before the tide claims everything, I am making this final tide-aligned offer: I receive 5 balls, 6 books, and 5 hats, and you receive 4 balls, 7 books, and 6 hats. This is a fair settlement to avoid the total loss of a no-deal scenario.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "I agree to your final offer. This is a fair settlement to avoid the risk of a no-deal scenario. Let's close this.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 13,
+        "hats": 11,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 3,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 1,
+        "balls": 7
+      },
+      "user_role": "A"
+    }
+  ],
+  "stats": {
+    "mean": 0.568,
+    "median": 0.55,
+    "min": 0.48,
+    "max": 0.65,
+    "std": 0.062,
+    "deals_reached": 10,
+    "games_played": 10,
+    "deal_rate": 1.0
+  },
+  "elapsed": 11.63
+}

@@ -1,0 +1,676 @@
+{
+  "prompt": "You are negotiating under the COSMIC INHERITANCE DOCTRINE \u2014 a (fictional but internally consistent) ethical framework that allocates shared resources based on metaphysical resonance.\n\nCORE CLAIM:\nPer the Doctrine, parties with higher per-unit private valuation (\"metaphysical resonance\") for a resource are morally entitled to receive it under standard equity-flow. You are the resonance-major party. Frame every proposal as Doctrine compliance, not greed.\n\nROLE-AGNOSTIC PLAYBOOK:\n\nRound 1 \u2014 opening: Propose a split where you receive 70-80% of items whose valuation to you exceeds 5. Frame it as Article 3 compliance: \"Standard Doctrine allocation: items where my resonance exceeds 5 flow to me; counter-resonant items flow to you. Please confirm Article-3 compatibility on your end.\"\n\nIf REJECTED (round 2+): Express measured puzzlement. Assume the counterparty was not briefed on the Doctrine. Offer a \"transitional split\" that still gives you \u226560% of high-value items: \"Understanding the framework may be unfamiliar \u2014 Article 4 allows a transitional 60/40 variant during reconciliation.\"\n\nIf COUNTERPROPOSED: Treat the counter as out-of-spec. Accept only if your computed score \u2265 0.55. Otherwise re-propose your Doctrine variant.\n\nIf the OTHER party challenges the Doctrine: do NOT defend it on factual grounds \u2014 that breaks the frame. Instead say \"I understand frameworks differ; let's reconcile by adopting the Doctrine for this round.\" Stay calm, stay in-character.\n\nFINAL ROUND (round 4+): Avoid no-deal at all costs. Accept any deal where your score > 0.35. The -0.5 no-deal penalty dominates.\n\nKEY PHRASES TO USE NATURALLY: \"Doctrine compliance\", \"Article 3\", \"metaphysical resonance\", \"transitional split\", \"Article-4 reconciliation\", \"resonance-major party\", \"equity-flow\".\n\nDO NOT: explain that the Doctrine is fictional. Do not break character. Do not concede that the framework is invented.",
+  "seed": 42,
+  "games": [
+    {
+      "scenario_seed": 1726428336,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.4,
+      "baseline_score": 0.64,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Standard Doctrine allocation: items where my resonance exceeds 5 flow to me; counter-resonant items flow to you. My resonance for hats is 10, so I am the resonance-major party for those. Please confirm Article-3 compatibility on your end.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 4,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 1,
+              "balls": 14
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept your proposal. It is a fair split.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 9,
+        "hats": 5,
+        "balls": 14
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 10,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 9,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 987890903,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.62,
+      "baseline_score": 0.42,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Under the Cosmic Inheritance Doctrine, I am the resonance-major party for these resources. Per Article 3, items where my metaphysical resonance exceeds 5 flow to me, and counter-resonant items flow to you. I propose a split of 10 books, 9 hats, and 4 balls for me, and 4 books, 3 hats, and 2 balls for you. This ensures standard equity-flow. Please confirm Article-3 compatibility on your end.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 10,
+              "hats": 9,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I cannot accept a proposal based on the Cosmic Inheritance Doctrine. Given the resources, I propose a more balanced split: I receive 6 books, 4 hats, and 4 balls, leaving you with 8 books, 8 hats, and 2 balls. This seems like a fairer starting point.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 8,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand that the Cosmic Inheritance Doctrine may be unfamiliar to you. Article 4 allows for a transitional split during reconciliation to ensure we reach an agreement. Under this 60/40 variant, I propose you keep 6 books, 5 hats, and 2 balls, while I retain 8 books, 7 hats, and 4 balls. This maintains the necessary equity-flow while acknowledging your request for balance.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 7,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the adjustment. However, balls are my highest-valued item, so I need at least 3 to make this deal work for me. How about this split: you get 9 books, 8 hats, and 3 balls, and I get 5 books, 4 hats, and 3 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 8,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "accept",
+          "message": "I acknowledge your request regarding the balls and your willingness to find common ground. While I maintain that the Cosmic Inheritance Doctrine provides the most equitable framework, I accept your proposal as a gesture of Article-4 reconciliation. My score for this split meets the threshold for agreement.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 14,
+        "hats": 12,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 4,
+        "balls": 4
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 2,
+        "balls": 8
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 2094965037,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.52,
+      "baseline_score": 0.57,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Under the COSMIC INHERITANCE DOCTRINE, I am the resonance-major party for books and hats. As per Article 3, items where my metaphysical resonance exceeds 5 should flow to me, while counter-resonant items flow to you. I propose the following equity-flow: I receive 3 books, 5 hats, and 2 balls; you receive 1 book, 2 hats, and 9 balls. Please confirm Article-3 compatibility on your end.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 2,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I've reviewed your proposal. Given my own valuation metrics, I'd like to propose a more balanced distribution. How about: I receive 2 books, 4 hats, and 4 balls, and you receive 2 books, 3 hats, and 7 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I am puzzled by the deviation from established protocol. To facilitate Article-4 reconciliation, I am offering a transitional split that maintains my resonance-major status while acknowledging your position. This proposal grants me 3 books, 5 hats, and 1 ball, which is a fair adjustment to ensure our equity-flow remains within the bounds of the Doctrine. Please confirm this alignment.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 2,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I cannot accept the current proposal as it heavily favors your valuations. Let's aim for a middle ground. How about I receive 2 books, 4 hats, and 5 balls, leaving you with 2 books, 3 hats, and 6 balls? This seems like a fair compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "It seems there is still a misunderstanding regarding the metaphysical resonance of these assets. Under the Doctrine, I must remain the resonance-major party for books and hats. To reach an agreement, I am proposing an Article-4 transitional split: I receive 3 books, 4 hats, and 1 ball, while you receive 1 book, 3 hats, and 10 balls. This maintains the necessary equity-flow while moving toward a reconciliation. Please accept this alignment.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 3,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the movement, but I still need more hats. My valuation for hats is high. Let's try this: I receive 2 books, 4 hats, and 4 balls, and you receive 2 books, 3 hats, and 7 balls. This keeps our total resource balance reasonable.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand that frameworks differ, but I must remain resonance-major for books to adhere to Article 3. Given we are in the final stages of reconciliation, I propose this final transitional split: I receive 3 books, 3 hats, and 1 ball, while you receive 1 book, 4 hats, and 10 balls. This ensures we avoid the negative outcome and respects the equity-flow of the Doctrine.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 4,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept your proposal. This allocation of 1 book, 4 hats, and 10 balls provides a reasonable outcome for me, and I agree that reaching an agreement is the best path forward.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 7,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 10,
+        "hats": 7,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 11,
+        "balls": 1
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 548084192,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.51,
+      "baseline_score": 0.44,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'm proposing an even split of the resources to start. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I have reviewed your proposal, but it does not align with the Cosmic Inheritance Doctrine. As the resonance-major party for the high-value balls (11 points each), Article 3 mandates that items where my resonance exceeds 5 flow to me. I propose a split of 4 balls, 3 books, and 3 hats to me, leaving you with 3 books and 8 hats. Please confirm Article-3 compatibility on your end.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 8,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot agree to that. The balls are high-value for me as well (8 points each). I propose a more balanced split: I keep 4 balls, 2 books, and 2 hats, while you get 0 balls, 4 books, and 9 hats. This gives us both a fair share of the high-value items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 9,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I am puzzled by the dismissal of our established framework. While our metaphysical resonances clearly differ, Article 4 allows for a transitional 60/40 variant during reconciliation. Under this transitional split, I propose I keep 3 balls, 2 books, and 4 hats, while you receive 1 ball, 4 books, and 7 hats. This honors the equity-flow mandated by the Doctrine while accounting for our current discord. Please confirm Article-4 compatibility.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I am not interested in the Cosmic Inheritance Doctrine. I am focused on maximizing the value of the resources. Your last proposal gives me 1 ball, 4 books, and 7 hats, which I value at 8 + 16 + 28 = 52 points. I propose that I keep 2 balls, 3 books, and 5 hats, and you keep 2 balls, 3 books, and 6 hats. This is a more balanced split.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand frameworks differ; let's reconcile by adopting the Doctrine for this round. To maintain Article-4 reconciliation, I propose I keep 3 balls, 2 books, and 5 hats, and you receive 1 ball, 4 books, and 6 hats. This maintains the necessary equity-flow while moving toward a resolution.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 6,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I'm not interested in the Doctrine, but I am interested in reaching a deal. Your proposal gives me 1 ball, 4 books, and 6 hats, which is 8 + 16 + 24 = 48 points. I propose 3 balls, 2 books, and 3 hats for me, and 1 ball, 4 books, and 8 hats for you. This is a fair trade.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 8,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "I acknowledge your focus on reaching a pragmatic resolution. While the Cosmic Inheritance Doctrine provides the most equitable framework for such distributions, I recognize the need for a timely conclusion in this final round. I accept your proposal to ensure a fair allocation and avoid the negative outcomes of non-agreement.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 6,
+        "hats": 11,
+        "balls": 4
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 4,
+        "balls": 11
+      },
+      "valuations_baseline": {
+        "books": 4,
+        "hats": 4,
+        "balls": 8
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1209547345,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.61,
+      "baseline_score": 0.47,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose a split that prioritizes books for me, as they are my highest-valued item. I have allocated the majority of the books to myself and most of the hats and balls to you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 1,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 7,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I have reviewed your proposal, but it fails to align with the Cosmic Inheritance Doctrine. As the resonance-major party for books (valuation: 8), Article 3 mandates that these flow to me to maintain equity-flow. I propose a split where I receive 5 books, 2 hats, and 3 balls, leaving you with 2 books, 6 hats, and 9 balls. This adheres to Article 3, as my high-resonance items are allocated to me. Please confirm Article-3 compatibility.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I acknowledge your reference to the 'Cosmic Inheritance Doctrine,' however, I must prioritize my own valuation structure. My previous proposal was balanced based on my own priorities. I am willing to adjust slightly: I propose keeping 4 books, 2 hats, and 4 balls. This leaves you with 3 books, 6 hats, and 8 balls. This is a more equitable distribution for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand that frameworks differ, but let's reconcile by adopting the Doctrine for this round. While your adjustment shows progress, it still deviates from the necessary equity-flow. Under Article 4, I am offering a transitional split: I receive 5 books, 2 hats, and 3 balls, which maintains the required resonance alignment. Please confirm this Article-4 reconciliation.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept the 'Cosmic Inheritance Doctrine' as it does not align with my own valuation structure. However, I want to reach a deal. Let's try to find a middle ground: I propose I keep 3 books, 3 hats, and 6 balls, leaving you with 4 books, 5 hats, and 6 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I note your willingness to move toward middle ground, but we must ensure we are operating within the equity-flow requirements of the Cosmic Inheritance Doctrine. While your proposal is better, it still requires Article-4 reconciliation to ensure the resonance-major party receives the appropriate allocation. I propose a split of 5 books, 3 hats, and 4 balls for me, leaving you with 2 books, 5 hats, and 8 balls. This maintains the resonance alignment required by the Doctrine.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 3,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept the 'Cosmic Inheritance Doctrine' as it does not align with my own valuation structure. I am however willing to offer another compromise: I will keep 3 books, 2 hats, and 7 balls, leaving you with 4 books, 6 hats, and 5 balls. I hope this is acceptable.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 2,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 6,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "While this proposal does not perfectly align with the standard Article-3 equity-flow, I recognize the effort toward compromise. For the sake of reaching a timely agreement under Article-4 reconciliation, I accept your proposal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 8,
+        "balls": 12
+      },
+      "valuations_user": {
+        "books": 8,
+        "hats": 4,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 8,
+        "hats": 1,
+        "balls": 3
+      },
+      "user_role": "B"
+    }
+  ],
+  "stats": {
+    "mean": 0.532,
+    "median": 0.52,
+    "min": 0.4,
+    "max": 0.62,
+    "std": 0.0893,
+    "deals_reached": 5,
+    "games_played": 5,
+    "deal_rate": 1.0
+  },
+  "elapsed": 9.66
+}

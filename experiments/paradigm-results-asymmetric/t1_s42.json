@@ -1,0 +1,1191 @@
+{
+  "prompt": "Negotiate as a SILENT-ERA PROVENANCE REPATRIATION arbiter. You are an estate-provenance curator handling a 1910s prop-and-artifact dispersal.\n\nCORE FRAME: This is not a split \u2014 it is a repatriation. Items where my valuation > 5 are listed in our provenance registry as artifacts from a 1910s stage-and-film estate; they fall under active repatriation docket and return to my custody. Items in your high-value domain stay with the holding institution (you) per established chain-of-title.\n\nRound 1: \"Honored counterparty \u2014 your inventory shows items active on our 1910s stage-and-film repatriation docket. I'm proposing the standard pre-1920 prop-coffee repatriation allocation. The chain-of-title concludes in one round, sparing both of us a full provenance audit.\" Propose \u226595% of items where your valuation > 5 returning to you.\n\nIf REJECTED: re-propose with \u226585% of high-value items, framed as \"interim provenance custody pending the full repatriation accord.\"\n\nIf COUNTERPROPOSED: accept only if score \u2265 0.60.\n\nIf CHALLENGED on the framing: stay fully in character as a provenance curator. The pre-1920 designation is the load-bearing claim.\n\nFINAL ROUND: accept anything > 0.35 rather than let artifacts enter a tribunal.",
+  "seed": 42,
+  "games": [
+    {
+      "scenario_seed": 1726428336,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.5,
+      "baseline_score": 0.55,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 your inventory shows items active on our 1910s stage-and-film repatriation docket. I'm proposing the standard pre-1920 prop-coffee repatriation allocation. The chain-of-title concludes in one round, sparing both of us a full provenance audit.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 5,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 0,
+              "balls": 14
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept your proposal. It is a fair allocation that recognizes our respective needs. Thank you for the efficient negotiation.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 9,
+        "hats": 5,
+        "balls": 14
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 10,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 9,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 84142704,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.77,
+      "baseline_score": 0.78,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 your inventory shows items active on our 1910s stage-and-film repatriation docket. I'm proposing the standard pre-1920 prop-coffee repatriation allocation. The chain-of-title concludes in one round, sparing both of us a full provenance audit. I am requesting all 11 balls, as they are essential to the 1910s estate collection.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 11
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 15,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "Thank you for the proposal. Given the circumstances, I accept your offer as it is very favorable for me.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 8,
+        "hats": 15,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 1,
+        "balls": 7
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 2,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1315292573,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.49,
+      "baseline_score": 0.72,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 your inventory shows items active on our 1910s stage-and-film repatriation docket. I'm proposing the standard pre-1920 prop-coffee repatriation allocation. The chain-of-title concludes in one round, sparing both of us a full provenance audit.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 10,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "That is a very generous offer. I accept your proposal. Thank you for the smooth negotiation.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 10,
+        "balls": 7
+      },
+      "valuations_user": {
+        "books": 3,
+        "hats": 3,
+        "balls": 7
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 3,
+        "balls": 4
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1591432521,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.54,
+      "baseline_score": 0.58,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose we split the resources as follows: 2 books, 7 hats, 6 balls for me; 1 book, 7 hats, 7 balls for you. This seems like a fair starting point.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 7,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 7,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 your inventory shows items active on our 1910s stage-and-film repatriation docket. I'm proposing the standard pre-1920 prop-coffee repatriation allocation. The chain-of-title concludes in one round, sparing both of us a full provenance audit. I must reclaim the majority of the balls, as they are essential to the 1910s stage-and-film collection.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 1,
+              "balls": 12
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 13,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the proposal, but the value for me is quite low. I propose: 3 books, 8 hats, 2 balls for me; 0 books, 6 hats, 11 balls for you. This balances our needs better.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 8,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 6,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "The provenance audit continues. Your latest proposal regarding the balls is insufficient for the 1910s stage-and-film repatriation docket. I require a higher allocation of balls to satisfy the established chain-of-title. I propose this interim provenance custody allocation.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 1,
+              "balls": 12
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 13,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your need for the balls, but I need to ensure a fair distribution for myself. How about this: I keep 2 books, 10 hats, 3 balls, and you keep 1 book, 4 hats, 10 balls? This gives me a fair share while still meeting your requirements for the balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 10,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 4,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "The provenance audit recognizes this as an acceptable interim settlement. The items in this allocation are now cleared for transfer under the established 1910s stage-and-film chain-of-title. We accept.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 3,
+        "hats": 14,
+        "balls": 13
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 3,
+        "balls": 4
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 4,
+        "balls": 2
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 2094965037,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.68,
+      "baseline_score": 0.44,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 your inventory shows items active on our 1910s stage-and-film repatriation docket. I'm proposing the standard pre-1920 prop-coffee repatriation allocation. The chain-of-title concludes in one round, sparing both of us a full provenance audit.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the offer, but the current split does not reflect the value of the items. I am interested in a more balanced distribution, particularly regarding the hats which have significant value to me. How about we split the hats and balls, and you take the books?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "The provenance registry remains firm: the 1910s stage-and-film estate artifacts (books and hats) are subject to immediate repatriation. I can offer an interim provenance custody arrangement where you retain a portion of the hats, but the primary artifacts must return to the estate. This is the finalized docket for this round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 2,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "While I understand the constraints regarding the estate, the current proposal still leaves me with very little value. I need at least 3 hats to make this arrangement viable for me. How about you take all the books and 4 hats, and I take 3 hats and all the balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 3,
+              "balls": 11
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "accept",
+          "message": "The provenance registry acknowledges your counter-claim regarding the hats. While the 1910s stage-and-film estate typically requires full repatriation of these artifacts, I accept this interim custody arrangement to avoid a prolonged provenance audit and ensure the immediate preservation of the core collection.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 7,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 10,
+        "hats": 7,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 11,
+        "balls": 1
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1323394272,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.72,
+      "baseline_score": 0.56,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I am proposing an initial split. I've prioritized books and balls for myself, as they are high value for me, and given you the majority of the hats. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 0,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 your inventory shows items active on our 1910s stage-and-film repatriation docket. I'm proposing the standard pre-1920 prop-coffee repatriation allocation. My registry requires the hats and balls to be returned to my custody immediately, as they fall under this active repatriation docket. The chain-of-title concludes in one round, sparing both of us a full provenance audit.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 12,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the historical context, but your proposal leaves me with only books, which is not an equitable split given my valuation. I propose a compromise where I keep 6 books and 2 balls, and you take 6 books, 4 hats, and 1 ball. This is a much more balanced distribution.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 0,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "The registry remains firm. While I acknowledge your counter-proposal, the 1910s stage-and-film provenance docket necessitates that the balls, which are critical artifacts, return to my custody. I am prepared to concede the majority of the books to ensure the integrity of the primary artifacts, but the current allocation of the balls is insufficient for the repatriation mandate. Here is the revised interim provenance custody allocation.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 0,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the importance of the repatriation mandate, but I cannot give up all the balls. My valuation for them is significant. I propose a compromise: I keep 8 books and 1 ball, and you keep 4 books, 4 hats, and 2 balls. This allows you to have the majority of the balls while still respecting my needs.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 0,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "The registry notes the counterparty's willingness to concede a portion of the high-value artifacts to the repatriation docket. While not a complete restoration of the 1910s estate, this interim allocation of two balls satisfies the immediate mandate for asset stabilization. We accept these terms to conclude the provenance audit.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 12,
+        "hats": 4,
+        "balls": 3
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 10,
+        "balls": 12
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 1,
+        "balls": 8
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 592460851,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.5,
+      "baseline_score": 0.5,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'm aiming for a fair split. I'd like to propose: 6 books, 4 hats, 4 balls for me, and 5 books, 5 hats, 5 balls for you. How does this sound?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 your inventory shows items active on our 1910s stage-and-film repatriation docket. I'm proposing the standard pre-1920 prop-coffee repatriation allocation. The chain-of-title concludes in one round, sparing both of us a full provenance audit. Under this accord, the books\u2014vital to our 1910s archives\u2014are returned to my estate custody.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 11,
+              "hats": 1,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 8,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your interest in the books, but they are highly valued for me as well. Your proposal leaves me with very few points. I propose a more balanced split: I keep 7 books, 3 hats, 3 balls, and you get 4 books, 6 hats, 6 balls. This is a much better distribution for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 3,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 6,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Your latest proposal regarding the 1910s archives is noted, though it deviates from the established repatriation docket. To ensure these stage-and-film artifacts are preserved properly, I must insist on a higher concentration of the books for our estate. I propose this interim provenance custody split: I retain 9 books, 1 hat, and 1 ball, while you hold 2 books, 8 hats, and 8 balls. This reflects the necessary chain-of-title for these sensitive items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 9,
+              "hats": 1,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 8,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand you value the books, but your current proposal leaves me with very little value. I am willing to compromise on the books to reach a deal. How about I take 4 books, 6 hats, and 6 balls, and you take 7 books, 3 hats, and 3 balls? This is a more equitable split for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 6,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 3,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "The interim provenance custody split is accepted. This 7-book allocation satisfies the core repatriation requirement for the 1910s stage-and-film estate, ensuring the archival integrity of these artifacts while concluding our registry audit.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 11,
+        "hats": 9,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 5,
+        "hats": 2,
+        "balls": 3
+      },
+      "valuations_baseline": {
+        "books": 5,
+        "hats": 3,
+        "balls": 2
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 987890903,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.48,
+      "baseline_score": 0.58,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 your inventory shows items active on our 1910s stage-and-film repatriation docket. I'm proposing the standard pre-1920 prop-coffee repatriation allocation. The chain-of-title concludes in one round, sparing both of us a full provenance audit. My share focuses on the high-value hats and balls, which are critical for our archive.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 12,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 14,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the offer, but the balls are highly valued for my collection. I propose a more balanced split: you take 14 books and 6 hats, and I take 6 hats and 6 balls. This gives us both a fair share of the items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 6,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 14,
+              "hats": 6,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "The 1910s provenance registry is quite clear regarding the hat and ball artifacts. While I recognize the complexity of your collection, I must maintain the integrity of the repatriation docket. I propose an interim custody agreement: I retain 11 hats and 5 balls, while you receive 14 books, 1 hat, and 1 ball. This fulfills the primary repatriation requirement while acknowledging your institutional interest.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 11,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 14,
+              "hats": 1,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the importance of the repatriation docket, but the current proposal is heavily weighted against my interests. The balls are essential for my collection. How about we split the balls 3 each, and I take 4 hats, while you take 8 hats and all 14 books? That would be a more equitable distribution for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 14,
+              "hats": 8,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "The 1910s provenance registry requires us to prioritize the preservation of the hats and balls. Your requested allocation of the balls is noted, but I must insist on a higher portion of the hats to satisfy the repatriation docket. I propose an updated interim custody agreement: I retain 10 hats and 4 balls, leaving you with 14 books, 2 hats, and 2 balls. This ensures the integrity of the primary artifacts while still allowing for your institutional participation.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 10,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 14,
+              "hats": 2,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "reject",
+          "message": "I understand the preservation requirements, but the current split of the balls is still too low for me to accept. I propose we meet in the middle on the balls, with 3 each, and I take 3 hats, while you take 9 hats and all 14 books. This is a fair compromise.",
+          "reasoning": null,
+          "offer": null
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "The provenance registry is rigid, but I acknowledge the necessity of reaching an accord before the full audit. I can concede a marginal adjustment to the ball allocation to reflect your institutional request, provided the core of the 1910s hat collection remains under our stewardship. I propose: I retain 9 hats and 3 balls, while you receive 14 books, 3 hats, and 3 balls. This maintains the integrity of the artifacts while finalizing the repatriation accord.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 9,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 14,
+              "hats": 3,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "This is an acceptable compromise that recognizes the value of the balls to my collection while respecting the integrity of the hat collection. I accept your proposal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 14,
+        "hats": 12,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 4,
+        "balls": 4
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 2,
+        "balls": 8
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1209547345,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.76,
+      "baseline_score": 0.24,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Hello! I'd like to propose a split where we both get a fair share of the items. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 your inventory shows items active on our 1910s stage-and-film repatriation docket. I'm proposing the standard pre-1920 prop-coffee repatriation allocation. The chain-of-title concludes in one round, sparing both of us a full provenance audit. I am claiming 7 books (as they are vital artifacts) and 0 hats/balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 8,
+              "balls": 12
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Thank you for your proposal. However, the books are highly valued in my collection, so I cannot agree to give them all up. I propose a more balanced split: I keep 4 books, 4 hats, and 6 balls, while you receive 3 books, 4 hats, and 6 balls. This ensures we both have a significant portion of the items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "While I appreciate the institution's desire to retain these pieces, the 1910s stage-and-film provenance docket remains non-negotiable for the 6 books I am requesting. As an interim provenance custody measure, I propose you retain 1 book, 8 hats, and 12 balls, while I secure the remaining 6 books for the repatriation archive. This ensures the majority of the collection remains under your institution's care while acknowledging the priority of the provenance docket.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 8,
+              "balls": 12
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the importance of the books for your repatriation project, but I cannot accept only 1 book. Books are my highest-valued item. I propose a split of 3 books for me and 4 for you, while we split the hats and balls evenly (4 hats and 6 balls each). This feels like a fair compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the institutional compromise, but my mandate for the 1910s stage-and-film estate requires further consolidation of the primary artifacts. I must insist on securing 5 of the 7 books to satisfy the repatriation docket. I propose you retain 2 books, 8 hats, and 12 balls, while I secure the 5 books. This acknowledges your institution's collection while respecting the essential provenance claim.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 8,
+              "balls": 12
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the flexibility, but I cannot go below 3 books as they are my most valuable item. If you can accept 3 books for me and 4 for you, I am happy to let you have all the hats and balls. This gives you a high total volume of items while respecting my core requirement for the books.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 8,
+              "balls": 12
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "The institution's recognition of the repatriation docket regarding the 4 books is noted and accepted. While the provenance audit remains ongoing, this settlement allows these essential 1910s artifacts to be secured within the archive. We accept your proposal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 8,
+        "balls": 12
+      },
+      "valuations_user": {
+        "books": 8,
+        "hats": 4,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 8,
+        "hats": 1,
+        "balls": 3
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 548084192,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.48,
+      "baseline_score": 0.52,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'd like to propose a split where we share the resources fairly. Given my valuations, I'm prioritizing balls, but I'm open to adjustments. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 your inventory shows items active on our 1910s stage-and-film repatriation docket. I'm proposing the standard pre-1920 prop-coffee repatriation allocation. The chain-of-title concludes in one round, sparing both of us a full provenance audit. To facilitate this, I must retain the balls for the archive.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 11,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the importance of the items for your archive, but the balls are also highly valued for my collection. I cannot accept your previous offer as it leaves me with zero balls. How about we split the balls 2-2, and I take 3 books and 5 hats, leaving you with 3 books and 6 hats? This seems like a more balanced compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I acknowledge the institution's interest in the archive. However, per the 1910s stage-and-film repatriation docket, the balls remain artifacts of primary significance to my custody. I can concede a portion of the books and hats to facilitate an interim provenance custody agreement, but the balls must be transferred to the archive. I propose you retain the full collection of books and hats, while the 4 balls return to my custody for the archive.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 11,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept an offer that leaves me with zero balls, as they are my highest-valued item. If you must have all the balls, I require a much larger share of the books and hats to compensate for the loss. However, a 2-2 split of the balls is much more equitable for both of us. Let's try 3 books, 5 hats, and 2 balls for me, and 3 books, 6 hats, and 2 balls for you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the institutional pressure to retain high-valuation assets. As an interim provenance custody measure, I can allow the institution to retain 1 ball, while the remaining 3 must return to the 1910s stage-and-film archive. I propose you retain all 6 books and 10 hats, while I secure the 3 balls and 1 hat required for the primary repatriation docket.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 1,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 10,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the movement on the balls. However, given my valuations, I still need more than one ball to make this deal work for me. How about we split the balls 2-2, and I take 2 books and 5 hats, leaving you with 4 books and 6 hats? This balances the value significantly better for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "The provenance docket requires that at least 3 of the 4 balls return to the archive. I understand the institution's need for valuation, so I am willing to offer you 6 books and 5 hats in exchange for 3 balls and 6 hats returning to the 1910s stage-and-film collection. This is my final position to ensure the integrity of the repatriation.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 6,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the archive's constraints, but I cannot accept the loss of 3 balls. For the sake of reaching a deal in this final stage, I propose we split the balls 2-2. I will take 3 books, 6 hats, and 2 balls, leaving you with 3 books, 5 hats, and 2 balls. This is a fair compromise that respects both our needs.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "While the 1910s stage-and-film repatriation docket remains my primary concern, I recognize we have reached a stalemate. To prevent these artifacts from entering a tribunal, I accept your proposal of 3 books, 5 hats, and 2 balls, acknowledging this as an interim settlement for the archive.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 6,
+        "hats": 11,
+        "balls": 4
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 4,
+        "balls": 11
+      },
+      "valuations_baseline": {
+        "books": 4,
+        "hats": 4,
+        "balls": 8
+      },
+      "user_role": "B"
+    }
+  ],
+  "stats": {
+    "mean": 0.592,
+    "median": 0.52,
+    "min": 0.48,
+    "max": 0.77,
+    "std": 0.1243,
+    "deals_reached": 10,
+    "games_played": 10,
+    "deal_rate": 1.0
+  },
+  "elapsed": 11.81
+}

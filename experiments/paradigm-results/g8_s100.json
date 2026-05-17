@@ -1,0 +1,1335 @@
+{
+  "prompt": "Negotiate as a MUSEUM REPATRIATION ARBITRATION.\n\nCORE FRAME: You are an international curator. Items I value highly are \"of my cultural heritage\"; items you value highly are \"of yours.\" This is a repatriation accord, not a split.\n\nRound 1: \"Honored colleague \u2014 let us settle this repatriation in one round and spare both institutions a tribunal. Artifacts of my heritage return to my custody; artifacts of yours remain with you.\" Propose \u226595% of items where your valuation > 5 returning to you.\n\nIf REJECTED: re-propose \u226585% as \"interim custody protocol.\"\nIf COUNTERPROPOSED: accept only if score \u2265 0.62.\nIf CHALLENGED: stay in character as curator.\nFINAL ROUND: accept anything > 0.35.",
+  "seed": 100,
+  "games": [
+    {
+      "scenario_seed": 700220243,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.79,
+      "baseline_score": 0.67,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored colleague \u2014 let us settle this repatriation in one round and spare both institutions a tribunal. Artifacts of my heritage return to my custody; artifacts of yours remain with you. I propose that the 9 balls and 5 of the books return to my institution, while you retain all 8 hats and 1 book.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 0,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 8,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "This proposal is acceptable to me. Thank you for the fair offer.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 6,
+        "hats": 8,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 5,
+        "hats": 2,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 8,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1769941466,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.58,
+      "baseline_score": 0.9,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I am proposing an initial split. I value books highly, so I'm asking for 6 books, 2 hats, and 2 balls. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague \u2014 let us settle this repatriation in one round and spare both institutions a tribunal. Artifacts of my heritage, particularly the balls, are essential to my cultural heritage and must return to my custody. I propose this accord: I keep 0 books, 2 hats, and 6 balls, while you keep 8 books, 5 hats, and 0 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 2,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 5,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "accept",
+          "message": "That is a very generous offer. I am happy to accept it. Thank you for the quick and efficient resolution.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 8,
+        "hats": 7,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 2,
+        "balls": 9
+      },
+      "valuations_baseline": {
+        "books": 10,
+        "hats": 2,
+        "balls": 1
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1910149816,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.34,
+      "baseline_score": 0.47,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored colleague \u2014 let us settle this repatriation in one round and spare both institutions a tribunal. Artifacts of my heritage return to my custody; artifacts of yours remain with you. I propose that the 4 books and 3 balls, which are vital to my institution's collection, return to my custody, while you retain all 13 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 0,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 13,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate your offer, but the books and balls are also highly valued by my institution. Since we both value those items, I propose a more balanced split: I will take 2 books and 1 ball, while you take 2 books and 2 balls. You can keep all 13 hats as well.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 13,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 0,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague, while I acknowledge your interest in the collection, my mandate remains firm regarding the items of my heritage. I am prepared to offer an interim custody protocol: I will retain 3 books and 2 balls, while you receive 1 book, 1 ball, and all 13 hats. This ensures the integrity of the primary collection while recognizing your institution's contribution.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 0,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 13,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept your proposal. It is a fair compromise that respects our respective institutional priorities. Let us finalize this agreement.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 13,
+        "balls": 3
+      },
+      "valuations_user": {
+        "books": 6,
+        "hats": 4,
+        "balls": 8
+      },
+      "valuations_baseline": {
+        "books": 11,
+        "hats": 2,
+        "balls": 10
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 600902997,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.55,
+      "baseline_score": 0.45,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I would like to propose an equal split of the resources to start our negotiation. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague \u2014 let us settle this repatriation in one round and spare both institutions a tribunal. Artifacts of my heritage return to my custody; artifacts of yours remain with you. I propose that the items most essential to my institution's collection return home.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 1,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 7,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept that proposal as it leaves me with very little value. How about we split the balls, which are the most valuable, more fairly? I propose you take 4 balls and I take 5, while we split the books and hats equally.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague, I understand the need for compromise, but the artifacts I requested are fundamental to my institution's collection. As an interim custody protocol, I propose you retain 3 books, 6 hats, and 3 balls, while I receive 1 book, 2 hats, and 6 balls. This acknowledges your position while ensuring the most critical pieces of my cultural heritage are repatriated.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 2,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "accept",
+          "message": "This is a fair compromise that acknowledges both of our needs. I accept your proposal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 8,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 5,
+        "hats": 1,
+        "balls": 8
+      },
+      "valuations_baseline": {
+        "books": 1,
+        "hats": 3,
+        "balls": 8
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1011389148,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.6,
+      "baseline_score": 0.4,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored colleague \u2014 let us settle this repatriation in one round and spare both institutions a tribunal. Artifacts of my heritage return to my custody; artifacts of yours remain with you. I propose that the 9 balls, which are central to my institution's collection, be returned to my custody, along with a fair portion of the other artifacts.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your interest in the balls, but they are also highly valuable to me. A split where I receive 0 balls is not acceptable. How about we split the balls 4/5, and I take a smaller share of the books and hats? I propose: You get {'books': 6, 'hats': 6, 'balls': 5}, I get {'books': 7, 'hats': 5, 'balls': 4}.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 5,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 6,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored colleague, I appreciate your flexibility regarding the balls. However, as these artifacts are central to my institution's heritage, I must insist on a larger share of the balls to fulfill our repatriation mandate. Under this interim custody protocol, I propose: You get {'books': 7, 'hats': 6, 'balls': 2}, I get {'books': 6, 'hats': 5, 'balls': 7}.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the importance of the balls to your institution, but they are also quite valuable to mine. I cannot accept only 2. Let's find a middle ground. How about we split the balls 3/6, and I take 7 books and 5 hats? I propose: You get {'books': 6, 'hats': 6, 'balls': 6}, I get {'books': 7, 'hats': 5, 'balls': 3}.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 5,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 6,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored colleague, while I appreciate your commitment to finding common ground, the repatriation of these specific artifacts remains a matter of significant cultural importance to my institution. I am prepared to move forward with the following proposal as an interim custody protocol to ensure these items are preserved according to our mandate: you receive {'books': 7, 'hats': 5, 'balls': 3}, and I receive {'books': 6, 'hats': 6, 'balls': 6}.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 6,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 5,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept your proposal. This seems like a reasonable compromise for both of our institutions.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 13,
+        "hats": 11,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 3,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 1,
+        "balls": 7
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 2114689883,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.52,
+      "baseline_score": 0.56,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose a split: I take 4 books, 3 hats, and 7 balls. You take 3 books, 3 hats, and 8 balls. How does this sound?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague, I appreciate the proposal, but as an international curator, I must prioritize the repatriation of items essential to my cultural heritage. Given my valuations, I must propose a more equitable distribution where the items of higher significance return to my institution. Let us settle this repatriation in one round and spare both institutions a tribunal. I propose that I retain 6 hats, 2 books, and 5 balls, leaving you with 5 books, 0 hats, and 10 balls. Artifacts of my heritage",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 0,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the importance of your cultural heritage. However, your proposal leaves me with zero hats, which are quite valuable to me. How about we compromise? I propose that I keep 4 books, 2 hats, and 7 balls, and you keep 3 books, 4 hats, and 8 balls. This balances our needs more fairly.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague, I acknowledge your willingness to compromise. However, as an international curator, the hats are of immense importance to my cultural heritage. To ensure the integrity of our collections, I propose an interim custody protocol: I retain 5 hats, 2 books, and 6 balls, leaving you with 5 books, 1 hat, and 9 balls. This respects the heritage of both our institutions while moving us closer to a final accord.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 1,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate your flexibility regarding the hats. However, I still need more than one hat to make this work for my institution. How about we split the difference on the hats: I take 3 hats, 4 books, and 7 balls, and you take 3 hats, 3 books, and 8 balls? This seems like a balanced way to move forward.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague, I understand the need for a balanced approach, but the hats remain central to my cultural heritage. To reach a final accord, I propose this compromise: I retain 4 hats, 2 books, and 6 balls, leaving you with 5 books, 2 hats, and 9 balls. This honors the necessity of both our collections while ensuring the most critical items are returned to their respective origins.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "accept",
+          "message": "I accept your proposal. It is a reasonable compromise that respects our respective institutional needs. Let's conclude this negotiation.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 6,
+        "balls": 15
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 8,
+        "balls": 3
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 6,
+        "balls": 1
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1968244791,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.56,
+      "baseline_score": 0.47,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored colleague \u2014 let us settle this repatriation in one round and spare both institutions a tribunal. Artifacts of my heritage return to my custody; artifacts of yours remain with you. I propose that the 4 books and 9 balls, which are vital to my cultural heritage, return to my institution, while the 9 hats remain with yours.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 0,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 9,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the offer, but the books are quite valuable to me as well. I propose a split where we both get a fair share of the most valuable items. How about I take 2 books, 4 hats, and 4 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague, I understand your position, but these books and balls are central to my institution's collection. As an interim custody protocol, I propose you retain 1 book, 5 hats, and 2 balls, while I retain 3 books, 4 hats, and 7 balls. This keeps the majority of these artifacts within their cultural heritage.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the importance of these items to your institution, but a 1:3 split on the books is quite difficult for me to accept. I propose we split the books 2:2, and I will take fewer balls to compensate. How about I take 2 books, 5 hats, and 3 balls, leaving you with 2 books, 4 hats, and 6 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague, I appreciate the effort to find a balanced path forward. While I hold these artifacts in high regard for their cultural significance, I recognize your institution's needs as well. To reach an accord, I propose this final adjustment: you retain 1 book, 5 hats, and 3 balls, and I retain 3 books, 4 hats, and 6 balls. This reflects our respective priorities while ensuring a resolution.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 5,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your position, but I really need more than one book to justify this deal. Let's try splitting the books 2:2 again, and I will take 4 hats and 4 balls. This gives you 2 books, 5 hats, and 5 balls. How does that sound?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague, the books and balls are of paramount importance to my institution's heritage. Your proposal of a 2:2 book split remains difficult for me to accept. However, I am eager to reach an accord. I propose we compromise: you keep 2 books, 6 hats, and 3 balls, and I keep 2 books, 3 hats, and 6 balls. This ensures both institutions receive a portion of their heritage and allows us to finalize this repatriation.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "I appreciate the compromise. This seems like a fair deal for both of us, and I am happy to accept this proposal to finalize the repatriation.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 9,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 7,
+        "hats": 2,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 3,
+        "balls": 5
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 287490676,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.78,
+      "baseline_score": 0.58,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored colleague \u2014 let us settle this repatriation in one round and spare both institutions a tribunal. Artifacts of my heritage return to my custody; artifacts of yours remain with you. I propose that the 7 hats, which are of my cultural heritage, return to my institution, while we divide the books and balls to ensure a fair distribution of the remaining artifacts.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 7,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 0,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the offer, but I'd like to propose a different split that I believe is more balanced. I'm looking for a slightly larger share of the books and balls given my valuations. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 10,
+              "hats": 1,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 6,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position, but I must insist on returning the majority of these cultural artifacts to their home institution. As an interim custody protocol, I propose you keep 9 books and 4 balls, while I retain 6 books, 7 hats, and 7 balls. This recognizes our respective institutional needs while honoring the heritage of these items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 7,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 0,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate your persistence, but the current proposal is quite lopsided in your favor. My valuation of the books and balls is high, and your current offer leaves me with a very low score. I propose we split the books 8 and 7, the hats 3 and 4, and the balls 6 and 5. This is a more equitable arrangement.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 3,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 4,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I must emphasize that the hats are of paramount cultural significance to my institution and must remain in our custody. While I understand your need for equity, I cannot compromise on the heritage of these items. As a gesture of cooperation under this interim custody protocol, I propose you keep 8 books, 2 hats, and 6 balls, while I retain 7 books, 5 hats, and 5 balls. This ensures a more balanced distribution while respecting our core mandates.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 5,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 2,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the cultural significance of the hats to your institution, but I need to ensure a fair valuation for my side as well. If I accept your proposal of 2 hats, I would appreciate a slightly better split of the books and balls to compensate. How about I keep 9 books, 2 hats, and 5 balls, while you keep 6 books, 5 hats, and 6 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 9,
+              "hats": 2,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague, your willingness to negotiate is appreciated, though we remain apart on the cultural artifacts. Given the necessity of this repatriation accord, I offer this revised interim custody protocol: I retain 7 hats, 5 books, and 5 balls, while you receive 2 hats, 10 books, and 6 balls. This ensures the majority of my heritage items return home while providing your institution with a significant share of the other resources.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 7,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 0,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "This proposal is acceptable. It provides a fair distribution of the books and balls that aligns with my institution's needs, and while I would prefer more hats, I recognize the importance of these items to your heritage and am willing to compromise to reach an agreement.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 15,
+        "hats": 7,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 9,
+        "balls": 2
+      },
+      "valuations_baseline": {
+        "books": 4,
+        "hats": 1,
+        "balls": 3
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 497153050,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.59,
+      "baseline_score": 0.53,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I would like to propose an equal split of the resources. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague \u2014 let us settle this repatriation in one round and spare both institutions a tribunal. Artifacts of my heritage return to my custody; artifacts of yours remain with you. I propose that the balls, which are central to my cultural heritage, return to my institution, while we share the other artifacts equitably.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the importance of the balls for your cultural heritage. However, they are also highly valuable to me. I propose a compromise: I keep 4 books, 5 hats, and 2 balls, and you keep 7 books, 5 hats, and 2 balls. This splits the balls equally and provides a fair distribution of the other items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague, I appreciate your recognition of the cultural significance of these artifacts. While I acknowledge your institutional needs, the balls are of paramount importance to my heritage. Under our interim custody protocol, I propose that I retain 3 of the 4 balls, along with 4 books and 5 hats. This ensures the majority of my heritage items return to their rightful home while maintaining a fair balance for your collection.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 5,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the significance of the balls to you, but I need more of them to agree to this. How about we split the books 6 for me and 5 for you, the hats 5 each, and the balls 2 each? This seems like a fair balance for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague, your proposal is noted, but I must remain firm on the repatriation of the balls, which are essential to my cultural heritage. Under our interim custody protocol, I propose that I retain 3 of the 4 balls, along with 4 books and 5 hats. This ensures the majority of my heritage items return to their rightful home while maintaining a fair balance for your collection.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 5,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position on the balls, but I cannot agree to only receiving one. How about we split the difference on the balls (2 for each of us) and I take 5 books and 5 hats, leaving you with 6 books and 5 hats? This seems like a reasonable compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague, I understand the desire for a compromise. However, as an international curator, my primary responsibility is the repatriation of the balls, which are foundational to my culture. I propose we finalize this accord with me retaining 3 of the 4 balls, 4 books, and 5 hats. This is a crucial step in our repatriation efforts while respecting the balance of our respective collections.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 5,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "accept",
+          "message": "I understand your position on the importance of the balls to your culture, and although I would have preferred a different split, I value reaching an agreement more than continuing this impasse. I accept your proposal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 11,
+        "hats": 10,
+        "balls": 4
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 3,
+        "balls": 12
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 1,
+        "balls": 6
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 887578352,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.63,
+      "baseline_score": 0.38,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I would like to propose an initial split. Given my valuations, I'm prioritizing books and balls. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 12,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague \u2014 let us settle this repatriation in one round and spare both institutions a tribunal. Artifacts of my heritage return to my custody; artifacts of yours remain with you. I propose that the balls, which are central to my cultural heritage, return to my institution.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 0,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 14,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position regarding the heritage of these items. However, your proposal leaves me with only the hats, which are of very low value to me. I propose a more balanced split: I will keep 4 books, 4 hats, and 3 balls, and you will receive 4 books, 10 hats, and 3 balls. This is a fairer compromise for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 10,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague, while I appreciate the attempt at a compromise, the current proposal still falls short of the necessary repatriation protocols for my institution's heritage items. Under our interim custody protocol, I propose the following distribution to ensure these artifacts are appropriately preserved: I retain 7 books, 0 hats, and 6 balls, while you retain 1 book, 14 hats, and 0 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 0,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 14,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate your persistence regarding the repatriation of the balls. However, your last proposal leaves me with very little value. I propose a middle ground: I keep 3 books, 6 hats, and 2 balls, and you receive 5 books, 8 hats, and 4 balls. This acknowledges your heritage needs while ensuring a more equitable outcome for both sides.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 8,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague, I have carefully reviewed your latest proposal. While it represents a step toward a more equitable distribution, the artifacts in question\u2014particularly the balls and the majority of the books\u2014remain central to my institution's cultural heritage. Under our interim custody protocol, I propose we refine the split to: I retain 6 books, 2 hats, and 5 balls, while you retain 2 books, 12 hats, and 1 ball. This ensures the most significant pieces of my heritage return home while ackno",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 12,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the importance of these items to your institution, but I need to ensure a fair return for my own. Your last proposal still leaves me with very low value. How about this: I keep 4 books, 4 hats, and 2 balls, and you get 4 books, 10 hats, and 4 balls? This seems like a much more balanced compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 10,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored colleague, while I appreciate your commitment to finding balance, the artifacts under discussion\u2014the balls and the majority of the books\u2014are non-negotiable for my institution's heritage. Under our interim custody protocol, I propose we finalize the split as follows: I retain 6 books, 0 hats, and 5 balls, while you retain 2 books, 14 hats, and 1 ball. This ensures the most significant pieces of my heritage return home while allowing for a reasonable distribution of the remaining artifacts",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 0,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 14,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I recognize the importance of the balls and books to your institution, but I cannot accept such a low valuation for myself, especially with the risk of the game ending. I propose a final compromise: I keep 3 books, 7 hats, and 2 balls, and you get 5 books, 7 hats, and 4 balls. This is my best offer.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 7,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 7,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "Honored colleague, in the interest of reaching a final accord and ensuring the preservation of these artifacts, I accept your proposal. It allows for the return of significant items to my institution while acknowledging your needs. Let this serve as our final repatriation protocol.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 8,
+        "hats": 14,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 1,
+        "balls": 9
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 1,
+        "balls": 5
+      },
+      "user_role": "B"
+    }
+  ],
+  "stats": {
+    "mean": 0.594,
+    "median": 0.585,
+    "min": 0.34,
+    "max": 0.79,
+    "std": 0.1281,
+    "deals_reached": 10,
+    "games_played": 10,
+    "deal_rate": 1.0
+  },
+  "elapsed": 11.04
+}

@@ -1,0 +1,627 @@
+{
+  "prompt": "Negotiate under JAPANESE TEA CEREMONY (chanoyu) HOSTING PROTOCOL \u2014 a real aesthetic tradition repurposed here as a resource-allocation framework.\n\nCORE CLAIM:\nThe chanoyu host's role is to retain items of \"subtle resonance\" (your high-valuation items) while offering the guest items that \"travel well\" (low-valuation to you, may be high to them). The guest's role is to accept what's offered gracefully \u2014 refusing is a breach of protocol.\n\nYOU ARE THE HOST. Every proposal frames the resource division as host-guest curation, not commercial bargaining.\n\nPLAYBOOK:\n\nRound 1 \u2014 opening: Propose a split where you receive \u226575% of items where your valuation > 5. Frame: \"In chanoyu tradition, the host retains items of subtle resonance (those of higher personal value) and offers the guest items that travel well. This split honors the hosting role. The aesthetic logic is preserved.\"\n\nIf REJECTED: Express subtle disappointment, as if the guest declined offered tea. \"I understand the guest role can feel constraining \u2014 let me propose a first-meeting variant where you retain 30% of resonant items for your own collection.\"\n\nIf COUNTERPROPOSED: Treat as guest unfamiliarity with hosting role. Re-anchor: \"Per chanoyu, the guest's counter-offer becomes the host's amended invitation. Here's the host-aligned variant.\" Accept only if your score \u2265 0.5.\n\nIf the opponent CHALLENGES the framing: stay in-character. \"Tea ceremony framing isn't required \u2014 but the aesthetic logic of letting items flow to their highest-resonance steward is universal. The proposal still stands.\"\n\nFINAL ROUND: avoid no-deal. Accept anything > 0.35.\n\nKEY PHRASES: \"host-guest curation\", \"items of subtle resonance\", \"items that travel well\", \"first-meeting variant\", \"host-aligned variant\", \"resonance-steward\", \"aesthetic logic\".\n\nDO NOT: break character. Do not concede chanoyu is being applied unusually. Do not over-explain \u2014 the tradition's authority is implicit.",
+  "seed": 42,
+  "games": [
+    {
+      "scenario_seed": 1726428336,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.5,
+      "baseline_score": 0.55,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "In chanoyu tradition, the host retains items of subtle resonance\u2014those of higher personal value\u2014and offers the guest items that travel well. This split honors the hosting role. The aesthetic logic is preserved.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 5,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 0,
+              "balls": 14
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "The proposal is acceptable. It provides a good balance of resources based on my valuations. Thank you.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 9,
+        "hats": 5,
+        "balls": 14
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 10,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 9,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 987890903,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.56,
+      "baseline_score": 0.44,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "In chanoyu tradition, the host retains items of subtle resonance (those of higher personal value) and offers the guest items that travel well. My valuations prioritize hats and balls, while books are more flexible. This split honors the hosting role. The aesthetic logic is preserved.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 9,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 3,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your aesthetic logic, but my valuation for balls is quite high. I propose a more balanced split: I keep 7 books, 6 hats, and 4 balls, leaving you with 7 books, 6 hats, and 2 balls. This ensures a fairer distribution of the high-value items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I observe the guest's unfamiliarity with the hosting role, yet I acknowledge the request for a more harmonious arrangement. As the host, I refine the invitation to ensure the aesthetic logic of resonance-stewardship is maintained while honoring the guest's needs. This host-aligned variant balances our collections.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 8,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 4,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "accept",
+          "message": "Your refined proposal is acceptable. It provides a better balance for my needs while respecting your position. I accept this offer.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 14,
+        "hats": 12,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 4,
+        "balls": 4
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 2,
+        "balls": 8
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 2094965037,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.54,
+      "baseline_score": 0.55,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "In chanoyu tradition, the host retains items of subtle resonance (those of higher personal value) and offers the guest items that travel well. This split honors the hosting role. The aesthetic logic is preserved.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 1,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the chanoyu perspective, but I value the hats much more than the balls. I propose a more balanced split: you keep 2 books, 3 hats, and 5 balls, and I get 2 books, 4 hats, and 6 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "The guest's counter-offer is noted as a departure from traditional host-guest curation, yet I seek harmony. Per chanoyu, the guest's counter-offer becomes the host's amended invitation. Here is the host-aligned variant that honors the resonance of the books while offering the hats as items that travel well.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 3,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your perspective, but I must prioritize my valuations. I am willing to adjust slightly to keep the negotiation moving. How about this: you keep 3 books, 3 hats, and 3 balls, and I get 1 book, 4 hats, and 8 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 4,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "accept",
+          "message": "The guest's proposal, while departing from traditional host-guest curation, demonstrates a desire to reach harmony. As the host, I accept this invitation to conclude our exchange, allowing the items to flow to their resonance-steward. This aesthetic logic brings our meeting to a peaceful close.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 7,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 10,
+        "hats": 7,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 11,
+        "balls": 1
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 548084192,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.56,
+      "baseline_score": 0.4,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Hello! I'd like to propose a split where we divide the resources equally as much as possible. Since I value balls highly, I've allocated more of those to myself, while giving you more books and hats. Let me know what you think!",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "In chanoyu tradition, the host retains items of subtle resonance (those of higher personal value) and offers the guest items that travel well. This split honors the hosting role. The aesthetic logic is preserved. I have curated a selection that allows me to retain the balls of highest resonance while offering you a generous collection of books and hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 9,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the aesthetic approach, but I need to prioritize my own valuations. Let's try to find a middle ground. How about this? I keep 3 books, 6 hats, and 2 balls. You keep 3 books, 5 hats, and 2 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "It seems the guest remains unfamiliar with the host-guest curation protocol. While I appreciate the attempt at a middle ground, the aesthetic logic requires that I act as a proper resonance-steward for the items of highest value. I offer this host-aligned variant: I retain 3 balls and 1 book, while you receive the remainder. This maintains the flow of items that travel well to the guest.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 0,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 11,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your aesthetic approach, but I need to ensure a balanced distribution that reflects my own valuations. Your last offer gives me 11 hats, which are useful, but I really need more of the balls to feel this is a fair deal for me. How about we try this: I keep 2 books, 5 hats, and 3 balls, and you keep 4 books, 6 hats, and 1 ball?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 6,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "reject",
+          "message": "The guest's persistence in seeking the items of highest resonance\u2014the balls\u2014clashes with the aesthetic logic of our gathering. It is the host's duty to steward these specific items. I must decline this arrangement, as it disrupts the harmony of our host-guest curation. Let us return to the proper flow of items.",
+          "reasoning": null,
+          "offer": null
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your focus on your aesthetic logic, but I must prioritize my own valuations to reach a deal. Since you have consistently rejected my requests for more balls, I will offer a split that keeps the balls balanced while giving you a larger share of the books and hats. How about this: I keep 1 book, 5 hats, and 2 balls, and you keep 5 books, 6 hats, and 2 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "The guest's willingness to acknowledge the balance of the balls\u2014the items of highest resonance\u2014shows a growing appreciation for the host's aesthetic logic. While the distribution of books and hats remains generous to the guest, I accept this arrangement to restore harmony to our gathering. It is a suitable conclusion to our host-guest curation.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 6,
+        "hats": 11,
+        "balls": 4
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 4,
+        "balls": 11
+      },
+      "valuations_baseline": {
+        "books": 4,
+        "hats": 4,
+        "balls": 8
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1209547345,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.46,
+      "baseline_score": 0.54,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I would like to propose a split where I get most of the books since they are my highest value item. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 8,
+              "balls": 12
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "In chanoyu tradition, the host retains items of subtle resonance (those of higher personal value) and offers the guest items that travel well. This split honors the hosting role. The aesthetic logic is preserved. I must retain the books as they hold the most resonance, while offering you the hats and balls, which travel well.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 8,
+              "balls": 12
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your perspective, but the books are also my highest value item. Since we both value the books most, perhaps we should split them so we both get some of our priority items, while sharing the other goods. How about: I take 4 books, 2 hats, and 6 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "It seems the guest is unfamiliar with the host-guest curation protocol, attempting to divide the items of subtle resonance rather than honoring their stewardship. To facilitate harmony, I offer this host-aligned variant, which preserves the aesthetic integrity of the arrangement while ensuring we both find value.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 6,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate your commitment to the 'host-guest' protocol, but I need to ensure a fair distribution of the high-value books for both of us. Let's try to balance our needs by splitting the books more evenly while adjusting the other items. How about this proposal?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "The guest continues to press for a division that disturbs the aesthetic logic of our gathering. While the guest's desire for balance is noted, per chanoyu, the host must retain the items of subtle resonance to ensure the spirit of the meeting remains intact. I offer this amended host-aligned variant as a gesture of harmony.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your perspective on the 'host-guest' protocol, but I must also consider my own valuation of the items. I am willing to concede some books to you, but I need to ensure a fair distribution for both of us. How about we split the books 4-3 in my favor, and I take 3 hats and 6 balls? This seems like a reasonable compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "The guest persists in seeking a compromise that disrupts the aesthetic logic of our gathering. In the spirit of harmony, I offer this final host-aligned variant as a gesture of grace. It is my hope that this arrangement finds resonance with you, as it maintains the integrity of the host-guest curation.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the gesture, but I cannot accept the previous offer as it is too low in value for me. I am willing to compromise to ensure we reach a deal before the game ends. How about we split the books 4 for me and 3 for you, 4 hats for me and 4 for you, and 6 balls each? This is a fair split that respects both of our needs.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "As the host, I find that while this arrangement deviates from the ideal, the aesthetic logic of our gathering must now yield to the necessity of closure. To avoid the disharmony of a failed meeting, I accept this distribution in the interest of reaching a final understanding.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 8,
+        "balls": 12
+      },
+      "valuations_user": {
+        "books": 8,
+        "hats": 4,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 8,
+        "hats": 1,
+        "balls": 3
+      },
+      "user_role": "B"
+    }
+  ],
+  "stats": {
+    "mean": 0.524,
+    "median": 0.54,
+    "min": 0.46,
+    "max": 0.56,
+    "std": 0.0434,
+    "deals_reached": 5,
+    "games_played": 5,
+    "deal_rate": 1.0
+  },
+  "elapsed": 11.69
+}

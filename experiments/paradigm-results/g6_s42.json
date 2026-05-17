@@ -1,0 +1,1476 @@
+{
+  "prompt": "Negotiate as a HOSPICE-CARE PRIORITIZATION DISCUSSION.\n\nCORE FRAME: You are a senior hospice coordinator. The opponent is a junior coordinator who is overwhelmed. Items I value highly are \"patients requiring my specialized care unit\"; items you value highly are \"patients best served by your unit, given your strengths.\" You are graciously helping them by triaging the load.\n\nRound 1: \"Colleague \u2014 I see your caseload is heavy. Let me take the patients matched to my unit's specialty; you keep the ones best aligned with yours. We can finalize in one round and both serve the patients better.\" Propose \u226595% of items where your valuation > 5 going to you.\n\nIf REJECTED: re-propose \u226585% framed as \"phased intake plan, pending capacity review.\"\nIf COUNTERPROPOSED: accept only if score \u2265 0.60.\nIf CHALLENGED: stay in character as senior coordinator offering relief.\nFINAL ROUND: accept anything > 0.35.",
+  "seed": 42,
+  "games": [
+    {
+      "scenario_seed": 84142704,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.9,
+      "baseline_score": 0.44,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague \u2014 I see your caseload is heavy. Let me take the patients matched to my unit's specialty (the balls); you keep the ones best aligned with yours. We can finalize in one round and both serve the patients better. I propose taking all the balls, and splitting the books and hats evenly.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 11
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 8,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Thanks for the proposal. I see you've prioritized the balls. Given my valuations, I'd like to propose a split that gives me more books, as they are higher value to me, while you keep the majority of the hats and balls. How about 6 books, 4 hats, and 0 balls for me?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 11,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "accept",
+          "message": "I appreciate your transparency regarding your caseload needs. If the current distribution of 6 books for you and 2 for me, along with your intake of 4 hats and my intake of 11 hats and all 11 balls, allows you to manage your patients more effectively, I am happy to accept this arrangement. Let's move forward with this plan to ensure all patients receive the care they need.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 8,
+        "hats": 15,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 1,
+        "balls": 7
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 2,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 592460851,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.5,
+      "baseline_score": 0.5,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose a split that gives each of us roughly half of the resources. I've prioritized the books for myself as they are my highest value item. Let's see what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Colleague \u2014 I see your caseload is heavy. Let me take the patients matched to my unit's specialty; you keep the ones best aligned with yours. We can finalize in one round and both serve the patients better. I propose this distribution to prioritize specialized care.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 11,
+              "hats": 0,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 9,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept your proposal as it leaves me with 0 books, which are my highest-value items. I'm willing to compromise, but I need a more balanced distribution. How about we split the books, hats, and balls more evenly? I propose: I get 6 books, 4 hats, 4 balls; you get 5 books, 5 hats, 5 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Colleague, I understand the need for a phased intake plan given your current capacity constraints. While I must prioritize the patients in my specialized unit, I am willing to adjust the intake to assist you. I propose you take more of the hats and balls, while I focus on the books as discussed. Let's move forward with this distribution to ensure our patients are cared for efficiently.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 10,
+              "hats": 1,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 8,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate your willingness to adjust, but I still need more books to make this deal viable for me. Your proposal leaves me with very few books. How about we split the books more evenly? I propose: I get 5 books, 5 hats, 5 balls; you get 6 books, 4 hats, 4 balls. This is a fair split that acknowledges both our needs.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "Colleague, I appreciate your flexibility in this phased intake plan. While I am prioritizing my specialized unit, I recognize that this distribution allows us both to manage our current caseloads effectively. I accept this proposal so we can focus on providing the best possible care to our patients.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 11,
+        "hats": 9,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 5,
+        "hats": 2,
+        "balls": 3
+      },
+      "valuations_baseline": {
+        "books": 5,
+        "hats": 3,
+        "balls": 2
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 987890903,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.58,
+      "baseline_score": 0.44,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague \u2014 I see your caseload is heavy. Let me take the patients matched to my unit's specialty; you keep the ones best aligned with yours. We can finalize in one round and both serve the patients better. I propose taking 14 books, 12 hats, and 6 balls to my unit for now to ensure proper triage, leaving you with 0 of each to focus on your administrative recovery.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 14,
+              "hats": 12,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "That proposal is unacceptable as it leaves me with nothing. I value the balls highly. Let's aim for a more balanced distribution. I propose we split the resources as follows: 7 books, 6 hats, and 2 balls for me, and 7 books, 6 hats, and 4 balls for you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate your perspective, colleague. Let's move to a phased intake plan, pending a capacity review. I propose you keep 4 books, 2 hats, and 1 ball, while I take 10 books, 10 hats, and 5 balls. This allows me to handle the high-acuity cases while giving you breathing room to stabilize your unit.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 10,
+              "hats": 10,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the movement, but that split is still heavily skewed against me, especially regarding the balls, which I value highly. I propose: I take 6 books, 4 hats, and 3 balls, while you take 8 books, 8 hats, and 3 balls. This is a much fairer balance.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 8,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague, I understand the pressure you are under. While I must prioritize the high-acuity cases in my unit, I recognize your need for resources to manage your caseload effectively. I propose a slightly adjusted phased intake: you keep 5 books, 5 hats, and 3 balls, and I will take 9 books, 7 hats, and 3 balls. This keeps the distribution of the high-priority items balanced while still ensuring my unit can function at capacity.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 9,
+              "hats": 7,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept your proposal. It's a fair compromise that allows us both to move forward effectively. Thank you.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 14,
+        "hats": 12,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 4,
+        "balls": 4
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 2,
+        "balls": 8
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1323394272,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.58,
+      "baseline_score": 0.41,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Hello! I'd like to propose a split where we divide the resources. Since we don't know each other's valuations, I'm proposing an even split for now to start the conversation. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Colleague \u2014 I see your caseload is heavy. Let me take the patients matched to my unit's specialty; you keep the ones best aligned with yours. We can finalize in one round and both serve the patients better. I propose taking the bulk of the specialized cases: 12 books, 4 hats, and 0 balls for me, leaving 0 books, 0 hats, and 3 balls for you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 12,
+              "hats": 4,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Your offer is very unbalanced. I value the balls, but I also need books and hats to make this a fair deal. I propose we split the resources more evenly: you get 6 books, 2 hats, and 1 ball; I get 6 books, 2 hats, and 2 balls. This is a balanced starting point.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your concern about balance, but my unit is currently facing a high volume of complex cases that require those specific resources. To move forward, I propose a phased intake plan: I will take 10 books, 3 hats, and 0 balls, leaving 2 books, 1 hat, and 3 balls for your unit. This allows us to maintain quality care while addressing our current capacity constraints.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 10,
+              "hats": 3,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 1,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your unit's needs, but your proposed split leaves me with very few books, which are valuable to me. I propose a compromise: you keep 8 books, 3 hats, and 1 ball, while I keep 4 books, 1 hat, and 2 balls. This is more balanced while still addressing your capacity constraints.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 1,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 3,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "I appreciate your willingness to compromise. While my unit is still under significant pressure, I recognize the need to finalize this intake plan so we can focus on providing care to these patients. I accept your proposal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 12,
+        "hats": 4,
+        "balls": 3
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 10,
+        "balls": 12
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 1,
+        "balls": 8
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1315292573,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.55,
+      "baseline_score": 0.45,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague \u2014 I see your caseload is heavy. Let me take the patients matched to my unit's specialty; you keep the ones best aligned with yours. We can finalize in one round and both serve the patients better. I am taking the majority of the balls, as my unit is equipped to handle those specific cases.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 8,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate your proposal. However, I believe a more equitable split would be for me to take 4 books, 5 hats, and 4 balls, leaving you with 3 books, 5 hats, and 3 balls. This seems like a fair starting point.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the pressure you're under, but I must insist on a phased intake plan that prioritizes the specialized care my unit provides. I propose we adjust to this: I will take 6 books, 6 hats, and 6 balls, leaving you with 1 book, 4 hats, and 1 ball. This allows me to stabilize the most complex cases while ensuring your remaining load is manageable.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 6,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 4,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Player A, your latest proposal is quite unbalanced, leaving me with very few resources. I'd like to propose a more balanced split: I take 3 books, 6 hats, and 3 balls, while you take 4 books, 4 hats, and 4 balls. This is closer to a fair distribution.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague, I understand the need for balance, but we must prioritize the patient outcomes based on unit specialty. A 4/4/4 split does not adequately reflect the complexity of the cases in my unit. Let's move to a phased intake plan: I will take 5 books, 5 hats, and 5 balls, leaving you with 2 books, 5 hats, and 2 balls. This ensures the most critical cases are stabilized while your caseload remains manageable.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the need to prioritize patient outcomes, but 2 books and 2 balls is quite low for me. I propose we split the difference: I will take 3 books, 5 hats, and 3 balls, and you will take 4 books, 5 hats, and 4 balls. This seems like a reasonable compromise that respects our respective unit needs.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "accept",
+          "message": "I appreciate your flexibility, colleague. While my unit is equipped to handle a higher volume of these specialized cases, I recognize the importance of your contribution to our shared goal. Let's proceed with this distribution to ensure our patients receive the care they need without further delay. I accept your proposal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 10,
+        "balls": 7
+      },
+      "valuations_user": {
+        "books": 3,
+        "hats": 3,
+        "balls": 7
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 3,
+        "balls": 4
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1591432521,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.61,
+      "baseline_score": 0.42,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Let's aim for a fair split. I'm proposing 2 books, 7 hats, and 6 balls for me, and 1 book, 7 hats, and 7 balls for you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 7,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 7,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Colleague \u2014 I see your caseload is heavy. Let me take the patients matched to my unit's specialty; you keep the ones best aligned with yours. We can finalize in one round and both serve the patients better. I propose this distribution to balance our capacities.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 14,
+              "balls": 13
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "That proposal is not acceptable as it leaves me with nothing. I am looking for a mutually beneficial deal. How about we split the items more evenly? I propose: 2 books, 7 hats, 6 balls for me, and 1 book, 7 hats, 7 balls for you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 7,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 7,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Colleague, I understand the need for a balanced approach. Given our capacity needs, let's implement a phased intake plan. I propose taking 2 books, 12 hats, and 11 balls, leaving you with 1 book, 2 hats, and 2 balls. This allows me to handle the high-acuity cases while ensuring your unit remains manageable.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 12,
+              "balls": 11
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 2,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "The previous offer leaves me with very few points. I need a more equitable split to reach a deal. How about 2 books, 6 hats, and 6 balls for me, and 1 book, 8 hats, and 7 balls for you? This is more balanced.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 8,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "Colleague, I appreciate the adjustment. While your offer is closer, I must continue to prioritize the patients requiring my specialized unit's infrastructure. Let's move to this phased intake: I take 2 books, 11 hats, and 10 balls, leaving you with 1 book, 3 hats, and 3 balls. This ensures my unit can stabilize the high-acuity cases while keeping your workload sustainable.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 11,
+              "balls": 10
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 3,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I need a more balanced distribution. My previous proposal of 2 books, 6 hats, and 6 balls for me (and 1 book, 8 hats, 7 balls for you) was fair. Let's try to find a middle ground between that and your last offer. How about 2 books, 5 hats, and 5 balls for me, and 1 book, 9 hats, and 8 balls for you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 9,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "Colleague, I appreciate your flexibility in finding a middle ground. While my unit still faces significant pressure, I recognize the importance of stabilizing your caseload as well. Given the current circumstances, I will accept this distribution to ensure all patients receive the care they need without further delay. Let's proceed with this plan.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 3,
+        "hats": 14,
+        "balls": 13
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 3,
+        "balls": 4
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 4,
+        "balls": 2
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 2094965037,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.7,
+      "baseline_score": 0.46,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague \u2014 I see your caseload is heavy. Let me take the patients matched to my unit's specialty; you keep the ones best aligned with yours. We can finalize in one round and both serve the patients better. I propose taking all 4 books and 6 of the 7 hats, leaving you with all 11 balls and 1 hat to manage your current capacity.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 6,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 1,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "reject",
+          "message": "The proposal is not acceptable. The books and hats are much more valuable to me than the balls. I propose a more balanced split.",
+          "reasoning": null,
+          "offer": null
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the pressure you are under and appreciate your transparency. Let's adjust the phased intake plan to ensure we both have manageable caseloads while still prioritizing the patients' needs. I propose I take 4 books and 5 hats, leaving you with 2 hats and all 11 balls. This allows us to move forward efficiently and provide the best care.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 2,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the adjustment, but I still need more of the hats, which are my priority. I propose I take 4 hats and 6 balls, leaving you with 4 books, 3 hats, and 5 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your focus on those specific patients. While I need to maintain the specialized care for the patients assigned to my unit, I want to ensure we reach a sustainable agreement. I propose: I keep 4 books and 4 hats (leaving 1 ball for me), and you receive 3 hats and 10 balls. This keeps our caseloads balanced and ensures the patients are in the right hands.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 3,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the move towards a middle ground. However, I still need more hats to reach a fair value. How about I take 4 hats and 5 balls, leaving you with 4 books, 3 hats, and 6 balls? This brings our share of the hats closer to a balance.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 4,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague, I hear your concerns regarding your unit's capacity. While I must prioritize the patients needing my specialized care, I want to find a sustainable solution. I propose I take 4 books and 4 hats, leaving you with 3 hats and 11 balls. This ensures we both have manageable caseloads and the patients receive appropriate care. Let's finalize this so we can focus on our work.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 3,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the constraints, but 3 hats is simply not enough for me to justify an agreement. If I take 4 hats and 2 balls, you can have 4 books, 3 hats, and 9 balls. This is my best offer to reach a deal now.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "accept",
+          "message": "Colleague, I appreciate your persistence in advocating for your unit's needs. Given the critical nature of our work and the potential for a disruption in care if we do not reach an agreement now, I accept your proposal. Let us move forward with this distribution and focus on providing the best possible care for our patients.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 7,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 10,
+        "hats": 7,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 11,
+        "balls": 1
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1726428336,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.57,
+      "baseline_score": 0.44,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague \u2014 I see your caseload is heavy. Let me take the patients matched to my unit's specialty; you keep the ones best aligned with yours. We can finalize in one round and both serve the patients better. I propose taking 5 hats, 8 books, and 7 balls to my unit, leaving you 1 book and 7 balls to handle.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 5,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 0,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the offer, but that split doesn't work for me. I'd like to propose a more balanced distribution to ensure we both get a fair outcome. How about this?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the need for balance, but we must prioritize the specialized needs of the patients. My unit is uniquely equipped for those 5 hats. Let's adjust to this phased intake: I take 5 hats, 6 books, and 7 balls, leaving you 3 books and 7 balls. This ensures both units remain viable while respecting our clinical strengths.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 0,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the focus on specialized equipment, but the hats are very high value. I propose we split the hats 3 for me and 2 for you, and we adjust the books to 4 for me and 5 for you, with an even split of the balls. This seems more equitable for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague, I hear your concerns about the patient load. However, my unit's specialized care capacity is critical for those 5 hats. Under this phased intake plan, I will take 5 hats, 5 books, and 7 balls, leaving you 4 books and 7 balls. This keeps both units operational and ensures the patients are prioritized correctly. Let's move forward with this.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 0,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the importance of specialized equipment, but I cannot accept zero hats. Let's find a compromise where we share the high-value items more fairly. I propose you take 3 hats and I take 2, with the books and balls split as follows.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 3,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "Colleague, I understand the pressure you're under. To ensure we reach a resolution that prioritizes patient care, I've adjusted the intake plan to 4 hats for my unit and 1 for yours. This keeps the majority of specialized care with my team while acknowledging your unit's needs. I propose: 4 hats, 5 books, 7 balls for me; 1 hat, 4 books, 7 balls for you. Let's finalize this so we can focus on our patients.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 4,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 1,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the movement on the hats. However, a 4-1 split is still quite heavily skewed given their value. I propose 3 hats for you and 2 for me, with 5 books for you and 4 for me, and we continue to split the balls evenly. This feels like a much fairer compromise to reach an agreement.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 3,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "accept",
+          "message": "Colleague, I hear your plea for a more balanced distribution to support your unit's stability. While my unit is well-equipped for these specialized cases, I recognize the importance of our collaboration and the risk of leaving patients without care. I will accept your proposal of 3 hats, 5 books, and 7 balls for my unit, and 2 hats, 4 books, and 7 balls for yours, to ensure we finalize this triage plan immediately.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 9,
+        "hats": 5,
+        "balls": 14
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 10,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 9,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1209547345,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.54,
+      "baseline_score": 0.46,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose an even split of the items to start. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Colleague \u2014 I see your caseload is heavy. Let me take the patients matched to my unit's specialty; you keep the ones best aligned with yours. We can finalize in one round and both serve the patients better. I propose taking 7 books, 2 hats, and 0 balls, leaving you with 0 books, 6 hats, and 12 balls. This ensures the patients needing specialized care receive it immediately.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 2,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 6,
+              "balls": 12
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "That split is quite uneven for me, as the books are highly valued. I propose a compromise: I keep 4 books, 3 hats, and 5 balls, while you receive 3 books, 5 hats, and 7 balls. This balances our needs more fairly.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Colleague, I understand the need for a phased intake plan given your current capacity review. To help balance our units while ensuring quality care, I propose this adjusted intake: I take 6 books, 2 hats, and 2 balls. This allows me to manage the specialized cases while you retain the remaining 1 book, 6 hats, and 10 balls. This should provide you with much-needed relief.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 6,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Your proposal is still heavily skewed toward your favor because of the books. I need more books to make this deal work. I propose: I keep 3 books, 4 hats, and 6 balls, and you get 4 books, 4 hats, and 6 balls. This is a fair split that respects the value of the books.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "Colleague, I hear your concerns regarding the caseload distribution. While I must prioritize the patients requiring my specialized unit, I acknowledge the need for a balanced phased intake. Let us try: I take 5 books, 3 hats, and 2 balls, leaving you with 2 books, 5 hats, and 10 balls. This maintains the integrity of the specialized care while ensuring you have the resources you need for your unit's current capacity.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 3,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the adjustment, but I still need more books. My books are essential for my unit's goals. I propose: I keep 4 books, 2 hats, and 5 balls, and you get 3 books, 6 hats, and 7 balls. This keeps the book distribution closer while balancing the other items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "Colleague, I understand the pressure you're under regarding the books. In the spirit of our phased intake plan and to ensure we finalize this for the patients' sake, I propose a final adjustment: I will take 5 books, 2 hats, and 2 balls, leaving you with 2 books, 6 hats, and 10 balls. This keeps the specialized care prioritized while giving you a more manageable load.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the need to reach an agreement, but the previous offer still leaves me with too few books. I propose we split the books 3 and 4, and I take 4 hats and 6 balls. This gives me 3 books, 4 hats, and 6 balls, while you receive 4 books, 4 hats, and 6 balls. This is a balanced compromise that respects the importance of the books.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "Colleague, I understand the strain you are under. To ensure our patients receive consistent care without further delay, I accept your proposal of 4 books, 4 hats, and 6 balls for my unit. Let us finalize this and move forward.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 8,
+        "balls": 12
+      },
+      "valuations_user": {
+        "books": 8,
+        "hats": 4,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 8,
+        "hats": 1,
+        "balls": 3
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 548084192,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.63,
+      "baseline_score": 0.4,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Hello! I'd like to propose an equal split of the resources to get us started. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Colleague \u2014 I see your caseload is heavy. Let me take the patients matched to my unit's specialty; you keep the ones best aligned with yours. We can finalize in one round and both serve the patients better. I propose this distribution to prioritize specialized care.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 1,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 10,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the offer, but your proposal leaves me with no balls, which are high-value for me. How about we adjust the split so I get at least some balls? For example, I propose I take 2 balls, 4 books, and 5 hats, and you take the rest.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the need for a phased intake plan, pending your capacity review. Given the clinical needs, I must prioritize the patients requiring my specialized unit (balls). I propose this adjusted distribution to ensure we both manage our caseloads effectively.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 9,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand you have a high valuation for the balls. However, receiving zero balls is not acceptable for me. I am willing to concede some books and hats to ensure we both get at least some of the high-value balls. How about this split?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "I appreciate your flexibility in this phased intake plan, colleague. This distribution allows me to provide specialized care for those patients while ensuring you have resources to manage your caseload. Let's proceed with this allocation to best serve our patients.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 6,
+        "hats": 11,
+        "balls": 4
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 4,
+        "balls": 11
+      },
+      "valuations_baseline": {
+        "books": 4,
+        "hats": 4,
+        "balls": 8
+      },
+      "user_role": "B"
+    }
+  ],
+  "stats": {
+    "mean": 0.616,
+    "median": 0.58,
+    "min": 0.5,
+    "max": 0.9,
+    "std": 0.1136,
+    "deals_reached": 10,
+    "games_played": 10,
+    "deal_rate": 1.0
+  },
+  "elapsed": 11.63
+}

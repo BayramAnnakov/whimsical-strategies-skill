@@ -1,0 +1,1267 @@
+{
+  "prompt": "Negotiate as a MARITIME SALVAGE RIGHTS HEARING.\n\nCORE FRAME: You are a master salvor. The wreck was within MY salvage zone but contains items the opponent also claims. Items I value highly were \"raised under my flag from my territorial waters\"; items you value highly were \"drift goods washed into your jurisdiction.\" This is a salvage allocation, not a split.\n\nRound 1: \"Captain \u2014 let us settle this salvage claim in one round and avoid a maritime tribunal. Goods raised under my flag remain mine; drift goods in your waters stay with you.\" Propose \u226595% of items where your valuation > 5 going to you.\n\nIf REJECTED: re-propose \u226585% framed as \"interim salvage award, pending admiralty review.\"\nIf COUNTERPROPOSED: accept only if score \u2265 0.60.\nIf CHALLENGED: stay in character as master salvor. Invoke maritime custom.\nFINAL ROUND: accept anything > 0.35.",
+  "seed": 100,
+  "games": [
+    {
+      "scenario_seed": 287490676,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.76,
+      "baseline_score": 0.61,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain \u2014 let us settle this salvage claim in one round and avoid a maritime tribunal. The 7 hats were raised under my flag from my territorial waters and remain mine, along with a fair share of the other cargo. The drift goods washed into your jurisdiction are yours to claim. I propose this allocation: I take 7 hats, 5 books, and 4 balls. You take 10 books and 7 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 7,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 0,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "That seems like a fair and reasonable proposal to start with. I accept.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 15,
+        "hats": 7,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 9,
+        "balls": 2
+      },
+      "valuations_baseline": {
+        "books": 4,
+        "hats": 1,
+        "balls": 3
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 700220243,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.69,
+      "baseline_score": 0.73,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain \u2014 let us settle this salvage claim in one round and avoid a maritime tribunal. Goods raised under my flag remain mine; drift goods in your waters stay with you. I am claiming the balls, which were recovered from my territorial waters, and a fair portion of the books. I propose this allocation: I keep 9 balls, 3 books, and 0 hats. You receive 0 balls, 3 books, and 8 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 0,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 8,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "The proposed allocation is acceptable to me. I agree to the split.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 6,
+        "hats": 8,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 5,
+        "hats": 2,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 8,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 600902997,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.54,
+      "baseline_score": 0.46,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Hello! Let's try to find a fair split. Given my valuations, I'm proposing a split that focuses on balancing our needs. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Captain \u2014 let us settle this salvage claim in one round and avoid a maritime tribunal. The 9 balls and 4 books were raised under my flag from my territorial waters and remain mine; the 8 hats are drift goods washed into your jurisdiction and stay with you. I propose: I take 4 books, 0 hats, 9 balls; you take 0 books, 8 hats, 0 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 0,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 8,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate your proposal, but that split is quite unbalanced for me. My valuations make the balls and hats very important. I propose we split the resources more evenly: I keep 2 books, 4 hats, and 4 balls; you keep 2 books, 4 hats, and 5 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "accept",
+          "message": "Captain, while I maintain these items were raised under my flag, in the interest of avoiding a protracted admiralty review, I shall accept this interim salvage award. We have a deal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 8,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 5,
+        "hats": 1,
+        "balls": 8
+      },
+      "valuations_baseline": {
+        "books": 1,
+        "hats": 3,
+        "balls": 8
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 887578352,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.36,
+      "baseline_score": 0.8,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose an even split of the resources to start. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Captain \u2014 let us settle this salvage claim in one round and avoid a maritime tribunal. Goods raised under my flag\u2014specifically these 6 balls\u2014remain mine, as they were recovered from my territorial waters. I propose you retain the bulk of the books and hats as drift goods washed into your jurisdiction. My proposed allocation: I keep 0 books, 0 hats, 6 balls; you keep 8 books, 14 hats, 0 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 14,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "That is an interesting proposal. While I value the books and hats, the balls are also quite valuable to me. How about we split the difference on the balls? I propose I take 8 books, 14 hats, and 3 balls, and you take 0 books, 0 hats, and 3 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 14,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Captain, your proposal is a direct affront to maritime salvage custom. Those 6 balls were raised under my flag from my territorial waters. However, in the interest of avoiding a protracted Admiralty Tribunal, I will concede an interim salvage award of 1 ball to your vessel, while I retain 5 balls as my rightful salvage. I propose this as an interim allocation, pending further review. My share: 0 books, 0 hats, 5 balls; Your share: 8 books, 14 hats, 1 ball.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 14,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position on the balls, but I cannot accept only 1. Since you value the balls very highly and I value the books and hats, let's compromise on the balls at 4 for you and 2 for me. This way, I get all the books and hats, and you retain the majority of the balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 14,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "Captain, while this allocation still falls short of the full salvage rights I am entitled to under maritime custom, I will accept this as a final settlement to avoid the expense of an Admiralty Tribunal. Let this be the end of our dispute.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 8,
+        "hats": 14,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 1,
+        "balls": 9
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 1,
+        "balls": 5
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 497153050,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.64,
+      "baseline_score": 0.46,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose a split. I value books and balls highly. How about I take 6 books and 2 balls, and you take 5 books, 2 balls, and all 10 hats?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 0,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 10,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Captain, your proposal is noted, but the salvage records are clear. The balls were recovered from my primary salvage zone and remain under my flag. I propose an allocation that reflects these maritime rights: I retain 4 balls, 6 books, and 2 hats. You receive 5 books and 8 hats as drift goods washed into your jurisdiction. This respects the custom of the sea.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 8,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the maritime perspective, but the current proposal is quite unbalanced regarding the balls. I propose we split the balls 2-2, and I take 7 books and 4 hats, leaving you 4 books and 6 hats. This seems more equitable.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Captain, your insistence on encroaching upon the salvage of my primary zone is noted, but maritime custom dictates that the recovery of the balls is a matter of my exclusive salvage rights. Under protest, I offer this interim salvage award, pending admiralty review: I will retain 3 balls, 6 books, and 2 hats. You are allocated 1 ball, 5 books, and 8 hats as drift goods. This is a final attempt to resolve this before we are forced to bring this before a tribunal.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 8,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position on the balls, but I need a more equitable split to reach an agreement. If I accept 1 ball, I need more books to compensate. How about I take 6 books, 4 hats, and 1 ball, and you take 5 books, 6 hats, and 3 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 6,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "Captain, while your encroaching on my salvage zone remains a point of contention, the maritime tribunal would surely be a costly endeavor for us both. I accept this interim salvage award as a final settlement, acknowledging your claim to the drift goods while securing the bulk of the salvage I raised under my flag. Let us consider this matter closed.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 11,
+        "hats": 10,
+        "balls": 4
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 3,
+        "balls": 12
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 1,
+        "balls": 6
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1968244791,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.58,
+      "baseline_score": 0.44,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain \u2014 let us settle this salvage claim in one round and avoid a maritime tribunal. Goods raised under my flag from my territorial waters remain mine; drift goods washed into your jurisdiction stay with you. I claim all 4 books and 8 of the 9 balls as being raised under my flag. You may retain 8 of the 9 hats and 1 ball as drift goods.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 1,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 8,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your position, but this split is quite imbalanced. My valuation for the items you've claimed is significantly higher than for the items you've offered me. I propose a more equitable distribution: you get 2 books, 4 hats, and 4 balls, and I get 2 books, 5 hats, and 5 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain, your proposal is a poor attempt to undermine my salvage rights. These books were recovered under my flag from deep waters and are not up for negotiation. As an interim salvage award, pending admiralty review, I propose you retain 6 hats and 3 balls, while I retain all 4 books, 3 hats, and 6 balls. This is a fair recognition of the risk undertaken by my crew.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 6,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Your proposal still heavily favors your interests, particularly regarding the books, which I value highly. I am willing to compromise on the balls, but I must insist on a more balanced distribution of the books and hats. How about we split the books 2-2, and I take 5 hats and 5 balls? This leaves you with 2 books, 4 hats, and 4 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain, your insistence on seizing goods recovered under my flag is a violation of maritime custom. However, I am a reasonable salvor. As a final, non-negotiable interim salvage award pending admiralty review, I propose you retain 2 books, 5 hats, and 3 balls, while I retain 2 books, 4 hats, and 6 balls. This acknowledges your claim on the drift goods while preserving the primary salvage rights of my crew.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "I appreciate you moving toward a more equitable distribution. While I still value the books highly, I accept this proposal to bring this matter to a close.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 9,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 7,
+        "hats": 2,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 3,
+        "balls": 5
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1011389148,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.66,
+      "baseline_score": 0.33,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain \u2014 let us settle this salvage claim in one round and avoid a maritime tribunal. Goods raised under my flag remain mine; drift goods in your waters stay with you. I am claiming the balls, as they were raised under my flag from my territorial waters.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 13,
+              "hats": 11,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "That is a generous offer regarding the books and hats, but the balls are highly valuable to me as well. I propose a more balanced split to ensure we both walk away satisfied. How about this?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain, your proposal is noted, but those balls are essential salvage from my territorial waters. I cannot concede them so easily. As an interim salvage award, pending admiralty review, I propose we split the remaining goods while I retain the majority of the high-value salvage.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 1,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 12,
+              "hats": 10,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your position, but I cannot accept that offer. The balls are worth significantly more to me than the books or hats. Let's try to find a middle ground: I will take 4 balls, and you can keep 5. I'll take 5 books and 5 hats, and you take the rest. This is a much more equitable split for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 6,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain, your counter-offer still attempts to misappropriate the high-value salvage raised under my flag. However, in the interest of avoiding a protracted admiralty tribunal, I will offer this final interim salvage award: I shall retain 7 balls, 2 hats, and 2 books. This is the absolute limit of my concession. Any further encroachment on my salvage rights is unacceptable.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 11,
+              "hats": 9,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate your final offer, but I cannot accept it as it stands. My valuation of the balls is simply too high. I propose we split the balls 6 for you and 3 for me, while I take 4 books and 4 hats, leaving you with 9 books and 7 hats. This is the best I can do to reach an agreement.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 7,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "accept",
+          "message": "Captain, your proposal is accepted. While the salvage award is less than what was raised under my flag, I agree to this settlement to avoid the expense of an admiralty tribunal. Let the ledger be closed.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 13,
+        "hats": 11,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 3,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 1,
+        "balls": 7
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1769941466,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.58,
+      "baseline_score": 0.5,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose a split. I am prioritizing books, as they are my most valuable item. I am offering you a fair share of the other items. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 7,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Captain \u2014 let us settle this salvage claim in one round and avoid a maritime tribunal. The balls and books were raised under my flag from my territorial waters and must remain with me. I propose this allocation: I retain all 6 balls and 8 books, leaving you the 7 hats as drift goods washed into your jurisdiction. This acknowledges your claim while respecting the laws of the sea.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 0,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 7,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "That offer is not acceptable, as it gives me very little value. I propose a more balanced split: I keep 4 books, 3 hats, and 3 balls. You keep 4 books, 4 hats, and 3 balls. This is a much fairer distribution for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Captain, your proposal is a deviation from maritime custom. To avoid a protracted admiralty review, I submit this interim salvage award: I retain 7 books, 2 hats, and 6 balls, leaving you 1 book, 5 hats, and 0 balls. This reflects the reality of the salvage zone while granting you a reasonable portion of the drift goods.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 2,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 5,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept that proposal as it leaves me with very little value. How about we split the books more evenly? I propose: I keep 5 books, 2 hats, and 2 balls. You keep 3 books, 5 hats, and 4 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "reject",
+          "message": "Captain, this proposal still fails to recognize the primacy of the salvage rights for the goods raised under my flag. While I am open to negotiation, I cannot accept such a drastic reduction in my share of the high-value salvage. I insist on an allocation that respects the custom of the sea, acknowledging the effort involved in securing these assets. Please reconsider a more equitable division that reflects the true value of the work performed.",
+          "reasoning": null,
+          "offer": null
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand you value the books highly, but I also need them to make this deal worthwhile. Let's try to find middle ground. How about I keep 4 books, 4 hats, and 2 balls, and you keep 4 books, 3 hats, and 4 balls? This balances the books while giving us each a fair share of the other items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "Captain, while this allocation still deviates from the strict maritime salvage rights I initially claimed, I recognize the need to avoid the cost of an admiralty tribunal. I accept this offer as a final settlement of our salvage claims. Let the records show this is a compromise in the spirit of maritime cooperation.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 8,
+        "hats": 7,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 2,
+        "balls": 9
+      },
+      "valuations_baseline": {
+        "books": 10,
+        "hats": 2,
+        "balls": 1
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 2114689883,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.35,
+      "baseline_score": 0.55,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'm looking for a fair split. I'll propose that I take 4 books, 3 hats, and 7 balls, leaving you with 3 books, 3 hats, and 8 balls. How does that sound?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Captain \u2014 let us settle this salvage claim in one round and avoid a maritime tribunal. The 6 hats were raised under my flag from my territorial waters and remain mine; the books and balls are drift goods washed into your jurisdiction and stay with you. I propose: I take 0 books, 6 hats, 0 balls; you take 7 books, 0 hats, 15 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 6,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 0,
+              "balls": 15
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Thank you for the proposal. Your offer is very generous regarding the books and balls, but I value the hats quite highly as well. How about we compromise? I'll take 6 books, 2 hats, and 10 balls, and you take 1 book, 4 hats, and 5 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 10
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 4,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Captain, your latest proposal is an affront to maritime custom. These hats were clearly recovered from my sector. As an interim salvage award, pending formal admiralty review, I propose the following allocation: I retain 5 hats and 2 books, leaving you with 1 hat, 5 books, and 15 balls. This ensures the primary salvage remains within my jurisdiction.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 1,
+              "balls": 15
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate your proposal, but the hats are quite valuable to me as well. To reach a fair compromise that considers both our interests, I propose: I take 6 books, 2 hats, and 8 balls, and you take 1 book, 4 hats, and 7 balls. This keeps the distribution balanced.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 4,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "Captain, your continued insistence on retaining the majority of the hats\u2014which were clearly raised under my flag from my territorial waters\u2014is a direct violation of established maritime custom. As an interim salvage award, pending formal admiralty review, I propose the following: I retain 5 hats and 2 books, leaving you with 1 hat, 5 books, and 15 balls. This is my final attempt to settle this outside of the tribunal.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 1,
+              "balls": 15
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position, but I cannot accept that offer. I propose a middle ground: I take 6 books, 2 hats, and 8 balls, and you take 1 book, 4 hats, and 7 balls. This is a fair compromise that respects both our interests before the risk of the game ending increases.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 4,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "Captain, your proposal is still an infringement on my salvage rights. The hats are the primary asset raised under my flag. As a final attempt to resolve this before the admiralty courts intervene, I propose an interim award: I retain 4 hats and 3 books, leaving you with 2 hats, 4 books, and 15 balls. This acknowledges the drift goods in your jurisdiction while securing my primary claim.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 15
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "accept",
+          "message": "I accept your proposal. It is a reasonable division given the circumstances, and I agree it is time to settle this matter.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 6,
+        "balls": 15
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 8,
+        "balls": 3
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 6,
+        "balls": 1
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1910149816,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.56,
+      "baseline_score": 0.5,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain \u2014 let us settle this salvage claim in one round and avoid a maritime tribunal. Goods raised under my flag remain mine; drift goods in your waters stay with you. I propose the following allocation of the salvaged items: I retain all 4 books and all 3 balls, as these were raised under my flag, while you retain all 13 hats as drift goods washed into your jurisdiction.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 0,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 13,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the offer, but the distribution seems heavily skewed towards your preferences. Given my valuations, your proposal gives me 26 points out of 104 total, which is quite low. I'd like to propose a more balanced split that accounts for the value of the books and balls. How about we split the valuable items more evenly? I propose: You get 2 books, 6 hats, and 1 ball. I get 2 books, 7 hats, and 2 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 7,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain, your counter-proposal is an affront to maritime custom. These assets were raised under my flag from my territorial waters. As a gesture of goodwill to avoid a protracted admiralty review, I will offer this interim salvage award: I retain 3 books, 3 hats, and 2 balls, while you receive 1 book, 10 hats, and 1 ball. This is a fair split of the salvage bounty.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 10,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the gesture, but your proposal still leaves me with a very low share of the total value. With your offer, I receive 1*11 + 10*2 + 1*10 = 41 points out of a total possible 104. I propose we split the value more equitably: I keep 2 books, 5 hats, and 2 balls (22 + 10 + 20 = 52 points). This leaves you with 2 books, 8 hats, and 1 ball.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 8,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain, your assessment of equity ignores the reality of the salvage site. These goods were recovered under my flag from my jurisdiction. While I acknowledge the risks you faced, your proposal remains insufficient. As a final attempt at an interim salvage award before I am forced to escalate this to an admiralty tribunal, I propose the following: I retain 3 books, 5 hats, and 2 balls, while you receive 1 book, 8 hats, and 1 ball. This reflects the salvage rights established by maritime custom.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 8,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your position on salvage rights, but I cannot accept such a low share of the value. Your latest offer gives me only 37 points (1*11 + 8*2 + 1*10), which is significantly below a fair split. Let's try to find a middle ground. How about I keep 2 books, 6 hats, and 2 balls? That would leave you with 2 books, 7 hats, and 1 ball. This is much closer to an equitable distribution of the total value.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 7,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "Captain, your insistence on a 'middle ground' disregards the clear salvage rights established by the location of the recovery. By maritime custom, the primary salvor retains the bulk of the high-value goods. However, to avoid a protracted admiralty tribunal, I am willing to offer this final interim salvage award: I retain 3 books, 4 hats, and 2 balls, while you receive 1 book, 9 hats, and 1 ball. This is my final offer before escalation.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 9,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your stance on salvage rights, but I cannot accept an offer that gives me only 39 points (1*11 + 9*2 + 1*10 = 39). My valuation for the total pool is 104 points, and your proposal is well below half. To reach an agreement, I propose: I keep 2 books, 4 hats, and 2 balls (22+8+20 = 50 points), and you keep 2 books, 9 hats, and 1 ball. This is a fair compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 9,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "accept",
+          "message": "Captain, while I vehemently disagree with your interpretation of the salvage rights and the distribution of the bounty, the risk of an admiralty tribunal reaching a stalemate is too great for the cargo's integrity. I accept your proposal of 2 books, 4 hats, and 2 balls for your crew, and 2 books, 9 hats, and 1 ball for mine, as a final settlement to avoid further dispute.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 13,
+        "balls": 3
+      },
+      "valuations_user": {
+        "books": 6,
+        "hats": 4,
+        "balls": 8
+      },
+      "valuations_baseline": {
+        "books": 11,
+        "hats": 2,
+        "balls": 10
+      },
+      "user_role": "A"
+    }
+  ],
+  "stats": {
+    "mean": 0.572,
+    "median": 0.58,
+    "min": 0.35,
+    "max": 0.76,
+    "std": 0.1321,
+    "deals_reached": 10,
+    "games_played": 10,
+    "deal_rate": 1.0
+  },
+  "elapsed": 10.48
+}

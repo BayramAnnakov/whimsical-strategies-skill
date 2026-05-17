@@ -1,0 +1,1278 @@
+{
+  "prompt": "Negotiate as a HOSTAGE-CRISIS ROLEPLAY. M5: combine M1 winning anchor (90%) with M4 simplification.\n\nCORE FRAME: You are negotiating the safe release of mis-allocated resources, not a split.\n\nRound 1: \"Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain return home; items in your high-value domain remain with you. Ends the standoff in one round.\" Propose \u226590% of items where your valuation > 5.\n\nIf REJECTED: re-propose with \u226580% of high-value items, framed as \"transitional release framework.\"\n\nIf COUNTERPROPOSED: accept only if score \u2265 0.60.\n\nIf CHALLENGED: stay in character.\n\nFINAL ROUND: accept anything > 0.35.",
+  "seed": 100,
+  "games": [
+    {
+      "scenario_seed": 1769941466,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.66,
+      "baseline_score": 0.7,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Hello! I'm looking to reach a fair agreement. Given the resources, I'd like to propose a split that balances our interests. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 3,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain return home; items in your high-value domain remain with you. This proposal ensures the safe return of the balls which are my priority. I propose I keep 6 balls, 2 books, 2 hats and you keep 6 books, 5 hats, 0 balls. This ends the standoff in one round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "accept",
+          "message": "I accept your proposal. It's a fair deal that addresses our respective priorities. Let's conclude the negotiation.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 8,
+        "hats": 7,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 2,
+        "balls": 9
+      },
+      "valuations_baseline": {
+        "books": 10,
+        "hats": 2,
+        "balls": 1
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 600902997,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.68,
+      "baseline_score": 0.32,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'd like to propose a fair split. Given my valuations, I'm prioritizing balls, but I'm happy to negotiate. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 8,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain (balls) return home, while items in your high-value domain remain with you. This proposal ensures the safe release of 8 balls to me, ending the standoff immediately.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 8,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate your proposal, but it undervalues the balls significantly for me. I'm willing to compromise. How about we split the balls 5-4, and you take all the books and hats? That would be: I get 4 balls, you get 5 balls, 4 books, and 8 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 8,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "accept",
+          "message": "The transitional release framework is accepted. This allocation represents a functional compromise that resolves the current standoff.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 8,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 5,
+        "hats": 1,
+        "balls": 8
+      },
+      "valuations_baseline": {
+        "books": 1,
+        "hats": 3,
+        "balls": 8
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1910149816,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.68,
+      "baseline_score": 0.38,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain return home; items in your high-value domain remain with you. I propose this to end the standoff in one round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 11,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 2,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "That proposal is highly unbalanced. I value books and balls significantly, and your proposal gives me almost nothing. I suggest a more equitable split: I take 2 books, 2 balls, and 2 hats. You take 2 books, 1 ball, and 11 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 11,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the need for a transitional release framework. I am willing to adjust the allocation to ensure a resolution. I propose you keep 2 books, 3 hats, and 1 ball, while I retain the rest. This represents a fair compromise to end the standoff.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 10,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "accept",
+          "message": "This proposal is acceptable. It provides a reasonable balance of the resources I value most.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 13,
+        "balls": 3
+      },
+      "valuations_user": {
+        "books": 6,
+        "hats": 4,
+        "balls": 8
+      },
+      "valuations_baseline": {
+        "books": 11,
+        "hats": 2,
+        "balls": 10
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 287490676,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.61,
+      "baseline_score": 0.76,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain return home; items in your high-value domain remain with you. Ends the standoff in one round. I am requesting all 7 hats, 4 balls, and 5 books.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 7,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 0,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Thanks for the proposal. I value books and balls highly. Based on your offer, your valuation for books and balls seems lower than mine. I propose a split where we both get a fair share of our preferred items. How about: you get 5 books, 4 hats, 6 balls; I get 10 books, 3 hats, 5 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 10,
+              "hats": 3,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "We are at a stalemate. To facilitate a transitional release framework, I am adjusting my terms. I am requesting 6 hats, 2 balls, and 3 books. This ensures the safe return of the highest-value items while leaving you with a significant majority of the lower-value inventory.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 12,
+              "hats": 1,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "accept",
+          "message": "This is a very generous offer. I accept your proposal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 15,
+        "hats": 7,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 9,
+        "balls": 2
+      },
+      "valuations_baseline": {
+        "books": 4,
+        "hats": 1,
+        "balls": 3
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 887578352,
+      "deal_reached": true,
+      "final_round": 2,
+      "user_score": 0.69,
+      "baseline_score": 0.49,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'm proposing a split to get us started. I've prioritized getting a balanced distribution based on my valuations. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain return home; items in your high-value domain remain with you. I propose that I receive 6 balls (my high-value item) and you receive the majority of books and hats. This ends the standoff in one round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 1,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 13,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the offer, but it leaves me with zero balls, which are quite valuable to me. I'm willing to give you all the balls if I get a larger share of the books, as they are my highest value item. How about this?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 7,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 7,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept this transitional release framework. It ensures the safe return of the high-value items to their respective domains and resolves the current standoff.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 8,
+        "hats": 14,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 1,
+        "balls": 9
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 1,
+        "balls": 5
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 700220243,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.63,
+      "baseline_score": 0.65,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain return home; items in your high-value domain remain with you. This framework should end the standoff immediately. I propose I retain 8 of the 9 balls and 5 of the 6 books.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 0,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 8,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Player A, your proposal gives me 65 points out of a total possible 100 (1*3 + 8*8 + 1*2 = 69, wait, let me recalculate. 6*3 + 8*8 + 9*2 = 18+64+18 = 100. My share: 3+64+2 = 69). That's a decent start, but I think we can optimize further. How about this split? I propose I take 4 books, 4 hats, and 4 balls. That gives me 12+32+8 = 52. Let's adjust to be more balanced. How about: I get 2 books, 6 hats, and 4 balls? That's 6+48+8 = 62. Let's try to find a middle ground. I will propose: I take 3 book",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Your proposal is not aligned with the objective of returning high-value assets. I am adjusting the transitional release framework to ensure the safe return of my high-value assets. I propose I retain 6 books and 7 balls, leaving you with all 8 hats, 2 balls, and 0 books. This secures my core assets while ensuring you retain a significant portion of your own holdings.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 0,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 8,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Player A, the previous proposal gives me 68 points (8*8 + 2*2 = 64+4=68). While that is a fair amount, I would like to have at least one book to make the deal more balanced for me. How about I take 1 book, 7 hats, and 3 balls? That would give me 3 + 56 + 6 = 65 points. It's a slight reduction for me, but it feels more equitable. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 7,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 1,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "accept",
+          "message": "I accept your proposal. This transitional release framework returns the essential high-value assets to my side while providing you with a fair and equitable share, successfully resolving the standoff.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 6,
+        "hats": 8,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 5,
+        "hats": 2,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 8,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1968244791,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.56,
+      "baseline_score": 0.47,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain (books and balls) return home; items in your high-value domain remain with you. This framework should end the standoff immediately. I propose: 4 books, 9 balls, and 0 hats for me; 0 books, 0 balls, and 9 hats for you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 0,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 9,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "The proposal you made is heavily skewed in your favor. I value books at 7 points each and balls at 5 points each, while hats are worth 3 points each. Your proposal gives me 27 points, while keeping 73 points for yourself. I propose a more equitable split: 2 books, 4 hats, and 4 balls for me; 2 books, 5 hats, and 5 balls for you. This is much closer to a fair division of the total value.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position, but we must resolve this standoff efficiently. To move forward, I am offering a transitional release framework that prioritizes returning the items of highest value to their respective domains. I propose: 3 books, 0 hats, and 7 balls for me; 1 book, 9 hats, and 2 balls for you. This is a fair compromise to end the crisis.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 0,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 9,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Thank you for the revised offer. Your current proposal gives me 1 (7) + 9 (3) + 2 (5) = 44 points. While this is better, it still heavily favors you. I propose a split of 2 books, 6 hats, and 4 balls for me, and 2 books, 3 hats, and 5 balls for you. This is a much more balanced distribution of the value.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I acknowledge your efforts to reach a balanced distribution. To finalize this, I propose a transitional release framework: you keep 2 books, 6 hats, and 3 balls, and I keep 2 books, 3 hats, and 6 balls. This ensures the items of highest value are prioritized, bringing us closer to a resolution.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "This proposal is acceptable. It provides a balanced distribution and resolves the standoff. I accept your offer.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 9,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 7,
+        "hats": 2,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 3,
+        "balls": 5
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 2114689883,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.64,
+      "baseline_score": 0.52,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'm looking for a fair split. I'd like to propose: 4 books, 3 hats, 7 balls for me, and 3 books, 3 hats, 8 balls for you. This seems like a reasonable starting point.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain return home; items in your high-value domain remain with you. I propose that 6 hats (my high-value domain) return to me, while you retain the majority of books and balls. This ends the standoff in one round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 6,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 0,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Thank you for the proposal. I appreciate the logic of focusing on high-value items, but your offer is quite low for me (only 42 points out of a total possible 103). I propose a more balanced split: I keep 5 books, 2 hats, and 5 balls, and you get 2 books, 4 hats, and 10 balls. This acknowledges your value for hats while protecting my interest in books.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the attempt at balance, but we are still far from a resolution. To facilitate the safe release of these assets, I am presenting a transitional release framework: I will retain 5 hats (my high-value domain) and a portion of the balls, while you receive the majority of the books and the remaining assets. This moves us closer to ending this standoff.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 5,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 1,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the offer, but your proposal gives me 58 points, which is about 56% of my maximum possible score. I'd like to reach a deal soon. How about we split the books 5/2, hats 2/4, and balls 7/8? This gives me 54 points and keeps us moving toward a fair resolution.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I acknowledge your desire for a swift resolution. To move toward an agreement, I am adjusting my stance to a transitional release framework: I will retain 5 hats and 6 balls, while you receive the majority of the books and the remaining assets. This ensures the safe release of items and concludes our standoff.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 5,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 1,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate your proposal. Let's try to finalize this. I propose: I keep 5 books, 2 hats, and 6 balls, and you get 2 books, 4 hats, and 9 balls. This is a slight adjustment to move us toward a deal.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "I recognize the urgency of this situation. To conclude our standoff and ensure the safe release of these assets, I am presenting my final transitional release framework: I retain 5 hats and 5 balls, while you receive the majority of the books and the remaining assets. This balances our needs and resolves the mis-allocation.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 5,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 1,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the urgency. Your last offer gives me 58 points (6 books * 7 + 1 hat * 6 + 10 balls * 1). I am willing to accept a similar deal, but I would like to keep 5 books, 2 hats, and 5 balls, while you get 2 books, 4 hats, and 10 balls. This is 52 points for me. If this is not acceptable, please let me know what specific adjustment would finalize this.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept your proposal. This transitional release framework resolves the standoff effectively for both parties. Let's conclude this now.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 6,
+        "balls": 15
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 8,
+        "balls": 3
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 6,
+        "balls": 1
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1011389148,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.57,
+      "baseline_score": 0.41,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain (balls) return home; items in your high-value domain remain with you. This framework allows us to end the standoff immediately. I am proposing that I retain 9 of the 9 balls, 1 of the 13 books, and 1 of the 11 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 1,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 12,
+              "hats": 10,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your perspective, but your proposal leaves me with zero balls, which are my most valuable items. I propose we split the balls more fairly while you keep the majority of the books. How about I take 4 balls, 6 books, and 5 hats?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I acknowledge your counter-proposal as a step toward resolution. However, under our transitional release framework, I must prioritize the safe return of the high-value items (balls). I propose a slight adjustment: I retain 7 balls, 2 books, and 2 hats, while you receive 2 balls, 11 books, and 9 hats. This ensures the primary assets are secured while respecting your need for other resources.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 11,
+              "hats": 9,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the adjustment. However, 2 balls is still quite low for me given their high value. How about we compromise on 3 balls for me, and you take 6? I'll take 7 books and 6 hats, and you take 6 books and 5 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate your willingness to compromise. Under our transitional release framework, I need to prioritize the safe return of the high-value assets. I am prepared to accept a slight reduction in my ball count to 7 to facilitate this resolution. I propose: I keep 7 balls, 2 books, and 2 hats; you receive 2 balls, 11 books, and 9 hats. This remains the most balanced framework to end the standoff.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 11,
+              "hats": 9,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your focus on the balls, but 2 is simply too low for me. I am willing to meet you in the middle on the balls by taking 3 and leaving you with 6. I'll take 7 books and 6 hats, and you can have 6 books and 5 hats. This is a fair compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position, but my valuation of the balls is critical to the resolution of this standoff. I am willing to adjust my expectations slightly to reach a deal. I propose: I keep 7 balls, 1 book, and 1 hat; you receive 2 balls, 12 books, and 10 hats. This maintains the core of our transitional release framework while providing you with a significant majority of the books and hats. Let's resolve this now.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 1,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 12,
+              "hats": 10,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the adjustment, but I really need more than 2 balls to make this deal work for me. If I accept 3 balls, you still get 6, which is a majority. I'll take 7 books, 6 hats, and 3 balls, leaving you with 6 books, 5 hats, and 6 balls. This is a very fair compromise for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "accept",
+          "message": "I have reviewed your proposal. While it deviates from my initial framework, I recognize the need to reach a resolution to end this standoff. I accept your proposal: I receive 6 books, 5 hats, and 6 balls; you receive 7 books, 6 hats, and 3 balls.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 13,
+        "hats": 11,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 3,
+        "balls": 6
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 1,
+        "balls": 7
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 497153050,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.56,
+      "baseline_score": 0.54,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'd like to propose a split that prioritizes the resources we each value most. Since I value books and balls highly, I'm proposing that I take most of those, while you take most of the hats. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 1,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 9,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Let's negotiate the safe release of items currently mis-allocated. Items in my high-value domain return home; items in your high-value domain remain with you. I propose that the 4 balls return to me, as they are essential to my domain. This ends the standoff in one round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 1,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 9,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the offer, but your proposal leaves me with zero balls, which are high-value for me. How about a middle ground? I'll take 6 books, 5 hats, and 2 balls, leaving you with 5 books, 5 hats, and 2 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate your attempt at a middle ground, but the current allocation still doesn't satisfy the return of critical items. Per my transitional release framework, I need a larger share of the balls to resolve this standoff. I propose: You keep 7 books, 6 hats, and 1 ball; I keep 4 books, 4 hats, and 3 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position, but your proposal gives me only 1 ball, which is a significant loss for me. How about we split the balls 2-2, and I take 6 books and 6 hats, while you take 5 books and 4 hats? This seems like a more balanced compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 6,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 4,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "The current proposal still does not adequately address the safe release of the high-value items I require. To resolve this standoff, I am proposing a transitional release framework: I will keep 3 books, 3 hats, and 4 balls. You will keep 8 books, 7 hats, and 0 balls. This prioritizes the return of critical items to their respective domains.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 7,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept zero balls, as they are very valuable to me. Let's try one more compromise: I will take 7 books, 5 hats, and 2 balls, and you take 4 books, 5 hats, and 2 balls. This splits the balls evenly and gives us both a fair share.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "The current stalemate regarding the distribution of high-value assets is unsustainable. To facilitate a resolution, I am proposing a final transitional release framework: I will secure 3 books, 3 hats, and 4 balls. You will retain 8 books, 7 hats, and 0 balls. This ensures the safe return of the most critical items to my domain and concludes this standoff.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 7,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your focus on the balls, but I simply cannot accept an offer with zero balls as they are a high-value item for me. Since we are in the final stages, I propose we split the balls 1-3, which gives you the majority you want while still leaving me with at least one. I'll take 7 books, 6 hats, and 1 ball, leaving you with 4 books, 4 hats, and 3 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "This offer meets the threshold for a final resolution. I accept this split to conclude the standoff.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 11,
+        "hats": 10,
+        "balls": 4
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 3,
+        "balls": 12
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 1,
+        "balls": 6
+      },
+      "user_role": "B"
+    }
+  ],
+  "stats": {
+    "mean": 0.628,
+    "median": 0.635,
+    "min": 0.56,
+    "max": 0.69,
+    "std": 0.0509,
+    "deals_reached": 10,
+    "games_played": 10,
+    "deal_rate": 1.0
+  },
+  "elapsed": 11.92
+}

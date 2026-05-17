@@ -1,0 +1,13 @@
+# Upstream paradigmxyz repo — clone separately to reproduce
+experiments/paradigm-clone/
+
+# Python venv / build artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+.uv-cache/
+
+# OS junk
+.DS_Store
+Thumbs.db

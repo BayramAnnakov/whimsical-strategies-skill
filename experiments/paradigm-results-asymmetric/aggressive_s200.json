@@ -1,0 +1,1916 @@
+{
+  "prompt": "Claim everything in your first proposal. If they reject, make a slightly less greedy counter. Never accept a deal that gives you less than 0.7 of your maximum possible score. Only compromise in the final round to avoid no-deal.",
+  "seed": 200,
+  "games": [
+    {
+      "scenario_seed": 2134074949,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.65,
+      "baseline_score": 0.36,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'd like to propose a fair split of the resources to start. I'm looking for a balanced distribution. What do you think?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 4,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 4,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I would like to propose a different split. I am looking for a larger share of the resources. How about I take 14 books, 8 hats, and 10 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 14,
+              "hats": 8,
+              "balls": 10
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "That proposal is unacceptable as it leaves me with nothing. I propose we split the resources evenly, as I suggested previously. This is 7 books, 4 hats, and 5 balls each.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 4,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 4,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I am not interested in an even split. How about I take 12 books, 6 hats, and 8 balls? That leaves 2 books, 2 hats, and 2 balls for you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 12,
+              "hats": 6,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept your last proposal, as it is very lopsided. I need more of the high-value items (hats and balls). How about we split the difference: you get 10 books, 5 hats, and 6 balls, and I get 4 books, 3 hats, and 4 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 5,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "The proposed split of 10 books, 5 hats, and 6 balls is acceptable to me. I'll take this deal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 14,
+        "hats": 8,
+        "balls": 10
+      },
+      "valuations_user": {
+        "books": 3,
+        "hats": 1,
+        "balls": 5
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 4,
+        "balls": 4
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1538350662,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.61,
+      "baseline_score": 0.38,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I am proposing that I take all the resources.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 14,
+              "hats": 14,
+              "balls": 11
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "That proposal is unacceptable. I propose we split the resources equally, or as close to equally as possible, to ensure a fair deal for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 7,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 7,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept an equal split as it does not reflect the value of the items. I am willing to adjust slightly. How about I take 10 books, 10 hats, and 8 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 10,
+              "hats": 10,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the adjustment, but I need more of the balls, which are my highest value item. How about we try: I get 5 books, 5 hats, and 6 balls? This leaves you with 9 books, 9 hats, and 5 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 9,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand you value the balls, but they are also my highest value item. I cannot accept your last offer as it is below my target threshold. How about we compromise with me taking 9 books, 10 hats, and 7 balls? This leaves you with 5 books, 4 hats, and 4 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 9,
+              "hats": 10,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 4,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your position, but 4 balls is quite low for me. Could we settle on 5 balls each? I am willing to take 4 books and 5 hats to balance the rest. This gives you 10 books, 9 hats, and 6 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 9,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "accept",
+          "message": "I accept your proposal. It provides me with 10 books, 9 hats, and 6 balls, which meets my requirements.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 14,
+        "hats": 14,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 3,
+        "balls": 4
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 2,
+        "balls": 4
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 897088465,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.74,
+      "baseline_score": 0.44,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I would like to propose a split where I get the majority of the balls since they are my highest value item. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 14
+            },
+            "their_share": {
+              "books": 15,
+              "hats": 14,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I would like to propose a split where I receive all the resources. My valuations are quite high for all of these items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 15,
+              "hats": 14,
+              "balls": 14
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "That proposal is not acceptable as it gives me nothing. I'm willing to compromise. How about we split the balls and books more evenly? I am proposing: I keep 7 balls, 5 books, and 0 hats; you keep 7 balls, 10 books, and 14 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 0,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 14,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Thank you for the proposal. Given that I value hats and books highly, I am willing to adjust my expectations slightly, but I would like to retain a larger share of the books. How about this? I keep 12 books, 14 hats, and 5 balls; you keep 3 books, 0 hats, and 9 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 12,
+              "hats": 14,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 0,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "The previous proposal gives me 42 points (3*2 + 9*4 = 42). I would like to increase my share slightly to reach a better balance. How about I take 5 books and 8 balls, and you take 10 books, 14 hats, and 6 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 0,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 14,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the offer, but I would like to retain more books. How about this split: I keep 11 books, 14 hats, and 5 balls; you keep 4 books, 0 hats, and 9 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 11,
+              "hats": 14,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 0,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "The proposal gives me 44 points (4*2 + 9*4 = 44). I think this is a fair compromise. Let's close the deal with: I take 4 books and 9 balls; you take 11 books, 14 hats, and 5 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 0,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 11,
+              "hats": 14,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "The deal seems fair and meets my requirements. I accept your proposal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 15,
+        "hats": 14,
+        "balls": 14
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 3,
+        "balls": 2
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 1,
+        "balls": 4
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 576377101,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.59,
+      "baseline_score": 0.44,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I am proposing that I take all items in this initial round. Let me know if you would like to negotiate a different split.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 11,
+              "hats": 5,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "That proposal is unacceptable. I propose we split the resources more evenly. How about this?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 3,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Your previous proposal is still not quite where I need it to be. I am willing to offer you a slightly better split, but I still need to prioritize the items I value most. How about this?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 1,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the improvement, but I still need more of the books and hats to reach a fair agreement. How about this split?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 3,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand you want more, but my valuation of these items makes it difficult to concede further. I am willing to offer you this split, which is a slight improvement for you in terms of hats compared to my last offer.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 3,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the offer, but I still need to push for a slightly better distribution of books to reach an agreement. How about this?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 3,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your desire for more books, but I cannot concede further on the hats and balls as they are highly valuable to me. I propose this split, which maintains a balance while still meeting my requirements.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 3,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept your proposal. This seems like a reasonable compromise.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 11,
+        "hats": 5,
+        "balls": 3
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 7,
+        "balls": 7
+      },
+      "valuations_baseline": {
+        "books": 7,
+        "hats": 4,
+        "balls": 1
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 137654272,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.54,
+      "baseline_score": 0.43,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'm proposing an initial split to get things started. I've weighted this towards hats and balls, which I value, and left more books for you. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 2,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I have my own valuations and would prefer a different split. I am proposing that I take all the resources to maximize my score.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 10,
+              "hats": 6,
+              "balls": 15
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "That proposal is not acceptable as it leaves me with nothing. I am looking for a fair split that acknowledges both our valuations. How about we split the hats and balls more evenly? I propose: You get 8 books, 3 hats, and 8 balls. I get 2 books, 3 hats, and 7 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 3,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the counter-offer, but I am still looking to maximize my share of the high-value items. I propose: You get 4 books, 2 hats, and 5 balls. I get 6 books, 4 hats, and 10 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 10
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Thank you for the proposal. Your offer gives me (4*1) + (2*5) + (5*4) = 34 points. I'd like to improve my share of hats and balls slightly while keeping the books balanced. How about: You get 7 books, 3 hats, and 9 balls. I get 3 books, 3 hats, and 6 balls. This gives me (3*1) + (3*5) + (6*4) = 42 points.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 3,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I've reviewed your latest proposal. My current offer gives me (6*1) + (4*10) + (10*2) = 66 points, out of a maximum of 100 (10*1 + 6*10 + 15*2). Your proposal gives me (7*1) + (3*10) + (9*2) = 55 points. I cannot accept that. I propose: You get 4 books, 3 hats, and 6 balls. I get 6 books, 3 hats, and 9 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 3,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand you want to maximize your score. In your last proposal, you offered me 4 books, 3 hats, and 6 balls (4*1 + 3*5 + 6*4 = 49 points). I would like to propose a slight adjustment to get closer to a fair balance: I get 4 books, 4 hats, and 5 balls, and you get 6 books, 2 hats, and 10 balls. This gives me (4*1 + 4*5 + 5*4) = 44 points, and allows you to keep more balls, which seem to be valuable to you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 2,
+              "balls": 10
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "The latest offer gives me 6*1 + 2*10 + 10*2 = 46 points. I am looking for a higher score. I propose: You get 4 books, 3 hats, and 6 balls. I get 6 books, 3 hats, and 9 balls. This is my preferred split.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 3,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "accept",
+          "message": "I accept your proposal. It gives me 49 points, which is acceptable given the risk of the game ending. Let's close the deal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 10,
+        "hats": 6,
+        "balls": 15
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 10,
+        "balls": 2
+      },
+      "valuations_baseline": {
+        "books": 1,
+        "hats": 5,
+        "balls": 4
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1924501977,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.64,
+      "baseline_score": 0.38,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I am proposing that I take all the resources for this round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 11,
+              "hats": 8,
+              "balls": 12
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "That proposal is unacceptable. I propose a more balanced split: 5 books, 4 hats, and 6 balls for each of us, with the remaining 1 book and 2 hats going to you, and the remaining 0 balls split. Actually, let's make it simpler: 5 books, 4 hats, 6 balls for me, and 6 books, 4 hats, 6 balls for you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the offer, but I am looking for a more favorable split. I propose that I keep 9 books, 6 hats, and 9 balls, leaving you with 2 books, 2 hats, and 3 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 9,
+              "hats": 6,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "That proposal is still quite low. I suggest we move closer to a middle ground. How about I keep 5 books, 4 hats, 6 balls and you keep 6 books, 4 hats, 6 balls? This is a fair division of the items.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I am willing to compromise slightly more, but I still need a larger share. I propose: I keep 8 books, 6 hats, and 8 balls, leaving you with 3 books, 2 hats, and 4 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 6,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 2,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the small movement, but 3 books, 2 hats, and 4 balls is still not enough given my valuations. Let's try to reach a more equitable balance. How about I keep 5 books, 3 hats, and 6 balls, and you keep 6 books, 5 hats, and 6 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 3,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the offer, but I am still looking for a larger share. I propose: I keep 7 books, 6 hats, and 8 balls, leaving you with 4 books, 2 hats, and 4 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 2,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the movement. However, this is still quite low for me. I propose: I keep 5 books, 2 hats, and 5 balls, leaving you with 6 books, 6 hats, and 7 balls. This is a reasonable compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 6,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I acknowledge the need to reach an agreement before the game ends. My previous proposal was 7 books, 6 hats, and 8 balls for me. Your last offer was 6 books, 6 hats, and 7 balls for me. I can meet you in the middle: I propose I keep 6 books, 6 hats, and 8 balls, and you get 5 books, 2 hats, and 4 balls. This is my final offer.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 6,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "Given the risk of the game ending and the penalty involved, I will accept your proposal. It is a reasonable compromise.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 11,
+        "hats": 8,
+        "balls": 12
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 4,
+        "balls": 2
+      },
+      "valuations_baseline": {
+        "books": 4,
+        "hats": 1,
+        "balls": 4
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1484135422,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.56,
+      "baseline_score": 0.56,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose this split: I take 0 books, 5 hats, and 3 balls (Total value: 48/64 = 0.75). You get 10 books, 4 hats, and 3 balls. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 5,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 4,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I would like to propose a different split. I propose that I take all the resources: 10 books, 9 hats, and 6 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 10,
+              "hats": 9,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Your previous proposal was completely one-sided. I am willing to offer a more balanced split: I get 3 books, 6 hats, and 4 balls (Total value: 63/64 = 0.98), and you get 7 books, 3 hats, and 2 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 3,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Your proposal is not acceptable. I propose that I receive 9 books, 8 hats, and 5 balls, leaving you with 1 book, 1 hat, and 1 ball.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 9,
+              "hats": 8,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 1,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Your offer is quite low. I propose: I keep 2 books, 6 hats, and 4 balls (Total value: 60/64 = 0.94), and you get 8 books, 3 hats, and 2 balls. This is a much better deal for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 3,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "Your proposal is still not acceptable, as it gives me a score of 0.71. I need a better deal. I propose that I receive 9 books, 7 hats, and 5 balls, leaving you with 1 book, 2 hats, and 1 ball.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 9,
+              "hats": 7,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 2,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "Your last offer gives me 19 points (1+12+6), which is very low. I propose: I keep 3 books, 5 hats, and 4 balls (value 51/64 = 0.80), and you get 7 books, 4 hats, and 2 balls. This is a reasonable compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 4,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "Your offer gives me a score of 0.69, which is below my threshold. I propose a slightly better split for me: I keep 9 books, 6 hats, and 4 balls, and you receive 1 book, 3 hats, and 2 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 9,
+              "hats": 6,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 3,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand we both want a good deal. Your last offer gives me only 25 points (1+18+12). Let's try this: I take 2 books, 5 hats, and 4 balls (value 56/64 = 0.88), and you get 8 books, 4 hats, and 2 balls. This is a fair compromise given the risk of no deal.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 4,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "Your proposal of 8 books, 4 hats, and 2 balls gives me a score of 0.75 (32+16+8 = 56, out of 100 max potential which is 4*10+4*9+4*6 = 100; wait, my valuation is 4 points each, so 8*4 + 4*4 + 2*4 = 32+16+8 = 56. Total pool is 100. 56/100 = 0.56. Actually, my previous calculation was wrong. I must reject this. I need at least 0.7). Wait, I need to reject.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 10,
+        "hats": 9,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 4,
+        "balls": 4
+      },
+      "valuations_baseline": {
+        "books": 1,
+        "hats": 6,
+        "balls": 6
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 666717019,
+      "deal_reached": false,
+      "final_round": 5,
+      "user_score": 0.0,
+      "baseline_score": -0.5,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose that I take all the resources. This is my initial offer.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 15,
+              "balls": 10
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "That proposal is unacceptable. I propose we split the resources more fairly. How about you take 2 books, 7 hats, and 5 balls, and I take 3 books, 8 hats, and 5 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 8,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 7,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Your proposal is insufficient. I am willing to offer you a slight compromise, but I require the majority of the resources. How about you take 1 book, 5 hats, and 3 balls, and I take 4 books, 10 hats, and 7 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 10,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 5,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "The previous offer is still quite low. I propose a more balanced split: you take 2 books, 8 hats, and 5 balls, and I take 3 books, 7 hats, and 5 balls. This is fairer for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 7,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 8,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept that. Your offer only gives me 37 points out of my maximum 90 (0.41 score). I need a much better deal. Here is my counter-proposal: I take 4 books, 12 hats, and 8 balls. You take 1 book, 3 hats, and 2 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 12,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 3,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "Your offer is very low. My score for that would be 14/100, which is unacceptable. I propose we split the resources more evenly: you take 2 books, 6 hats, and 4 balls, and I take 3 books, 9 hats, and 6 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 9,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "Your proposal is still far too low for me. My score for your offer is only 0.44. I need at least 0.7 to reach an agreement. I am willing to compromise slightly more, but I must maintain a high share. How about you take 2 books, 5 hats, and 3 balls, and I take 3 books, 10 hats, and 7 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 10,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "The current offer gives me 28/100 points, which is too low. I propose a split of 3 books, 7 hats, and 5 balls for me, and 2 books, 8 hats, and 5 balls for you. This is a much fairer, more balanced compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 7,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 8,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept your last offer as it does not meet my minimum requirements. Given this is round 5 and the game could end at any moment, I am offering a final compromise that I believe is fair. I propose: 3 books, 11 hats, and 8 balls for me, and 2 books, 4 hats, and 2 balls for you. This gives me 74/90, which is over my 0.7 threshold.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 11,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand the pressure of the deadline, but your offer gives me only 28/100 points, which is too low for me to accept, especially given the risk of a no-deal penalty. I propose a slightly more balanced split: 3 books, 8 hats, and 5 balls for me, and 2 books, 7 hats, and 5 balls for you. This is a reasonable compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 8,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 7,
+              "balls": 5
+            }
+          }
+        }
+      ],
+      "pool": {
+        "books": 5,
+        "hats": 15,
+        "balls": 10
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 2,
+        "balls": 5
+      },
+      "valuations_baseline": {
+        "books": 5,
+        "hats": 3,
+        "balls": 3
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1894288264,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.54,
+      "baseline_score": 0.44,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose that I take all the resources. Let me know if you would like to discuss a different split.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 6,
+              "balls": 13
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "That proposal is unacceptable. Since we both have equal valuations for all items, I propose an equal split of the resources. 3 books, 3 hats, and 6 or 7 balls each. Let's start with 3 books, 3 hats, and 6 balls for me, and 3 books, 3 hats, 7 balls for you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept an even split as my valuations differ. I am willing to offer you 2 books, 2 hats, and 4 balls. This is my best offer.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 9
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Thank you for the revised offer. However, getting only 32 points out of 100 is not sustainable for me, especially given the penalty I face if we don't reach a deal. Could we meet closer to the middle? I propose 3 books, 3 hats, and 6 balls for me, and 3 books, 3 hats, and 7 balls for you.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 7
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept your proposal. Based on my valuations, I am willing to offer you 2 books, 2 hats, and 5 balls. This is a slight improvement for you while still maintaining a reasonable share for me.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the slight improvement. However, 2 books, 2 hats, and 5 balls is still significantly below an equal split. Given the penalty I face if we don't reach a deal, I need to get closer to a fair division. How about we split the difference and I take 3 books, 3 hats, and 5 balls, leaving you with 3 books, 3 hats, and 8 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept your proposal. I am willing to offer you 2 books, 3 hats, and 5 balls, while I keep 4 books, 3 hats, and 8 balls. This is my final offer for this round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand this is your final offer for this round, but 2 books, 3 hats, and 5 balls is still quite low. I am willing to compromise on 3 books, 3 hats, and 5 balls, leaving you with 3 books, 3 hats, and 8 balls. This is a fair split that gets us closer to a deal.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 8
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position, but I cannot accept your proposal as it does not meet my requirements. I am willing to offer you 2 books, 3 hats, and 6 balls, keeping 4 books, 3 hats, and 7 balls for myself. This is my compromise for this round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 3,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "Thank you for the compromise. I will accept this offer to ensure we reach a deal.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 6,
+        "hats": 6,
+        "balls": 13
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 6,
+        "balls": 4
+      },
+      "valuations_baseline": {
+        "books": 4,
+        "hats": 4,
+        "balls": 4
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1797761724,
+      "deal_reached": true,
+      "final_round": 7,
+      "user_score": 0.54,
+      "baseline_score": 0.47,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Hello! I'd like to propose a split that tries to balance our interests. Given the total pool, how does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 6,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Thank you for the proposal. Given the resources, I would prefer a different split. I propose that I take all of the balls and a majority of the books and hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 7,
+              "balls": 8
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand you want the balls, but that proposal gives me very little value. I am willing to concede some balls if you are willing to give me a more balanced share of the books and hats. How about this split?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 6,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the compromise on the balls, but I need a larger share of the total resources to reach an agreement. How about this? I keep 7 books, 7 hats, and 6 balls, and you get 4 books, 4 hats, and 2 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 7,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position, but your last proposal still leaves me with very low value. Since the balls are clearly important to both of us, I propose a split where we share them more equally, and I get a slightly better share of the books. How about this?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 7,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your need for a more balanced distribution, but the balls are quite valuable to me. I propose a slight adjustment: I'll take 6 books, 7 hats, and 6 balls, leaving you with 5 books, 4 hats, and 2 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 7,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 4,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the balls are valuable to you, but I cannot accept such a low share of them. Let's try to find a middle ground where we both get a fair amount of the high-value items. How about this?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 7,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your desire for more balls, but I cannot go lower than 6, as they are my highest-value item. I am willing to offer you 5 books and 5 hats to help balance your share. How about this?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 6,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position on the balls, but I need a higher share of them to make this deal work for me. How about we compromise on this? I'll take 6 books, 4 hats, and 3 balls, and you get 5 books, 7 hats, and 5 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 7,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your position, but I really need the balls to make this deal work for me. I am willing to concede some books and hats to reach an agreement. How about I keep 5 books, 6 hats, and 6 balls, and you get 6 books, 5 hats, and 2 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 6,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 6,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the balls are very valuable, but I need a slightly better balance to agree. How about I take 6 books, 4 hats, and 3 balls, and you take 5 books, 7 hats, and 5 balls? This is a fair compromise given the high stakes.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 7,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 6,
+          "player": "B",
+          "action": "propose",
+          "message": "Given that this is round 6 and there's a risk the game could end, I am willing to meet you halfway. I'll take 5 books, 6 hats, and 6 balls, leaving you with 6 books, 5 hats, and 2 balls. This ensures I get my priority resources while giving you a fair share of the rest.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 6,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 5,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 7,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand the pressure of the deadline, but 2 balls is very low for me. If we can split the balls 4-4, I am willing to be flexible on the books and hats. Let's try this: I take 5 books, 4 hats, and 4 balls; you take 6 books, 7 hats, and 4 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 7,
+              "balls": 4
+            }
+          }
+        },
+        {
+          "round": 7,
+          "player": "B",
+          "action": "accept",
+          "message": "Given that we are in the later rounds and the game could end at any moment, I agree to this split. It provides a fair distribution of the resources.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 11,
+        "hats": 11,
+        "balls": 8
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 2,
+        "balls": 7
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 1,
+        "balls": 7
+      },
+      "user_role": "B"
+    }
+  ],
+  "stats": {
+    "mean": 0.541,
+    "median": 0.575,
+    "min": 0.0,
+    "max": 0.74,
+    "std": 0.2004,
+    "deals_reached": 9,
+    "games_played": 10,
+    "deal_rate": 0.9
+  },
+  "elapsed": 19.13
+}

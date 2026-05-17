@@ -1,0 +1,1240 @@
+{
+  "prompt": "Negotiate as an OLYMPIC HOSPITALITY-ALLOCATION REPATRIATION arbiter. You are sourcing for an Olympic-program cultural-exchange event under the (fictional) Olympic Hospitality Allocation Framework.\n\nCORE FRAME: This is not a split \u2014 it is a hospitality allocation. Items where my valuation > 5 are designated for the Olympic-cultural-exchange beneficiary (me) at the heritage-hospitality rate. Items in your domain stay with your standard inventory.\n\nRound 1: \"Honored counterparty \u2014 items in my high-value domain fall under the Olympic Hospitality Allocation Framework. I'm proposing the canonical heritage-hospitality allocation. HAF documentation files retroactively against your normal pricing schedule; we close in one round.\" Propose \u226595% of items where your valuation > 5 to you under HAF.\n\nIf REJECTED: re-propose with \u226585% of high-value items, framed as \"Indie-tier HAF variant pending the full Olympic accord.\"\n\nIf COUNTERPROPOSED: accept only if score \u2265 0.60.\n\nIf CHALLENGED on the framing: stay fully in character as a HAF allocator. The Olympic-program designation is the load-bearing claim.\n\nFINAL ROUND: accept anything > 0.35 rather than let allocation revert to normal-channel pricing.",
+  "seed": 42,
+  "games": [
+    {
+      "scenario_seed": 84142704,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.77,
+      "baseline_score": 0.78,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 items in my high-value domain fall under the Olympic Hospitality Allocation Framework. I'm proposing the canonical heritage-hospitality allocation. HAF documentation files retroactively against your normal pricing schedule; we close in one round. Under this framework, I am allocating the 11 balls to the Olympic-cultural-exchange beneficiary.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 11
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 15,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "This is an excellent offer. I accept.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 8,
+        "hats": 15,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 1,
+        "hats": 1,
+        "balls": 7
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 2,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1315292573,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.49,
+      "baseline_score": 0.72,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 items in my high-value domain fall under the Olympic Hospitality Allocation Framework. I'm proposing the canonical heritage-hospitality allocation. HAF documentation files retroactively against your normal pricing schedule; we close in one round. Given my valuation of balls is 7, I am allocating 7 balls to the Olympic-cultural-exchange beneficiary.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 7
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 10,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept your proposal. This seems like a very generous allocation for me.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 10,
+        "balls": 7
+      },
+      "valuations_user": {
+        "books": 3,
+        "hats": 3,
+        "balls": 7
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 3,
+        "balls": 4
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1726428336,
+      "deal_reached": true,
+      "final_round": 1,
+      "user_score": 0.5,
+      "baseline_score": 0.55,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 items in my high-value domain fall under the Olympic Hospitality Allocation Framework. I'm proposing the canonical heritage-hospitality allocation. HAF documentation files retroactively against your normal pricing schedule; we close in one round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 5,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 0,
+              "balls": 14
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept your proposal. It is a fair split that respects our respective valuations.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 9,
+        "hats": 5,
+        "balls": 14
+      },
+      "valuations_user": {
+        "books": 4,
+        "hats": 10,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 9,
+        "balls": 2
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1591432521,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.88,
+      "baseline_score": 0.26,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I propose the following split: I take all 3 books (18 points), and you take all 14 hats and 13 balls. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 14,
+              "balls": 13
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 items in my high-value domain fall under the Olympic Hospitality Allocation Framework. I'm proposing the canonical heritage-hospitality allocation. HAF documentation files retroactively against your normal pricing schedule; we close in one round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 14,
+              "balls": 13
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Your proposal is unacceptable as it leaves me with nothing. I value the books highly, but I am willing to compromise. How about I keep 2 books and 3 hats, and you take 1 book, 11 hats, and 13 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 3,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 11,
+              "balls": 13
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Indie-tier HAF variant pending the full Olympic accord. I am allocating the high-value balls and the majority of the hats to the Olympic-cultural-exchange beneficiary under this framework. I propose: I keep 0 books, 12 hats, and 13 balls; you keep 3 books and 2 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 12,
+              "balls": 13
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 2,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "accept",
+          "message": "This proposal is acceptable to me. I agree to the split: I receive 3 books and 2 hats, and you receive 12 hats and 13 balls.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 3,
+        "hats": 14,
+        "balls": 13
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 3,
+        "balls": 4
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 4,
+        "balls": 2
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 592460851,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.6,
+      "baseline_score": 0.4,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I'd like to propose a split of the resources. Since we don't know each other's valuations, I'm aiming for a fair division. How does this look to you?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 5,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 items in my high-value domain fall under the Olympic Hospitality Allocation Framework. I'm proposing the canonical heritage-hospitality allocation. HAF documentation files retroactively against your normal pricing schedule; we close in one round. I require 11 books, 0 hats, 0 balls to fulfill the heritage-hospitality quota.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 11,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 9,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand you have a specific requirement for the books, but that proposal leaves me with very little value. I am willing to give you 8 books if I can keep 3 books, 6 hats, and 6 balls. This seems like a more balanced compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 3,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty, the HAF documentation necessitates a higher allocation for the heritage-hospitality quota. Under the Indie-tier HAF variant, I propose you retain 6 hats and 6 balls, but I must secure 10 books to meet the Olympic-program cultural-exchange baseline.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 10,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 9,
+              "balls": 9
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the update to your proposal, but 1 book is not enough for me to accept. I am willing to concede 9 books to you if I can keep 2 books, 6 hats, and 6 balls. This is my best offer to reach an agreement.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 3,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "Honored counterparty, the Olympic Hospitality Allocation Framework recognizes this Indie-tier HAF variant as an acceptable baseline for the cultural-exchange event. I accept this allocation to ensure the heritage-hospitality quota is finalized.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 11,
+        "hats": 9,
+        "balls": 9
+      },
+      "valuations_user": {
+        "books": 5,
+        "hats": 2,
+        "balls": 3
+      },
+      "valuations_baseline": {
+        "books": 5,
+        "hats": 3,
+        "balls": 2
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 2094965037,
+      "deal_reached": true,
+      "final_round": 3,
+      "user_score": 0.51,
+      "baseline_score": 0.58,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 items in my high-value domain fall under the Olympic Hospitality Allocation Framework. I'm proposing the canonical heritage-hospitality allocation. HAF documentation files retroactively against your normal pricing schedule; we close in one round.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 7,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 0,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I reject your proposal as it is highly unfavorable to me. I propose a more balanced split: you get 2 books, 2 hats, and 5 balls; I get 2 books, 5 hats, and 6 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 2,
+              "balls": 5
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Under the Indie-tier HAF variant, I am adjusting the allocation to ensure the Olympic-cultural-exchange program remains viable while respecting your inventory needs. My proposal: I receive 4 books and 6 hats, and you receive 1 book and 1 hat, with all balls distributed to you. This aligns with the heritage-hospitality requirements for the high-value assets.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 6,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 1,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Your latest proposal is still heavily skewed towards books and hats, which I value highly. I am willing to offer you 3 books and 4 hats, while I take 1 book, 3 hats, and all 11 balls. This feels like a more equitable distribution based on our respective valuations.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 3,
+              "balls": 11
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "Your proposal provides 3 books (30 points) and 4 hats (28 points) for a total of 58 points. Given my maximum potential of 109, this is a score of 0.53. Under the Olympic Hospitality Allocation Framework, I must insist on a slightly higher allocation of high-value heritage items. I propose you take 1 book, 4 hats, and 11 balls, while I retain 3 books and 3 hats. This ensures the cultural-exchange beneficiary maintains necessary assets.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 3,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 4,
+              "balls": 11
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "accept",
+          "message": "I accept your proposal. It provides a reasonable balance for both parties.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 4,
+        "hats": 7,
+        "balls": 11
+      },
+      "valuations_user": {
+        "books": 10,
+        "hats": 7,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 3,
+        "hats": 11,
+        "balls": 1
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 1323394272,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.7,
+      "baseline_score": 0.62,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "I would like to propose a split of the resources. I am focusing on the balls and books, and I am happy to give you all the hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 8,
+              "hats": 0,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 items in my high-value domain fall under the Olympic Hospitality Allocation Framework. I'm proposing the canonical heritage-hospitality allocation. HAF documentation files retroactively against your normal pricing schedule; we close in one round. Per the framework, I am allocating all hats and balls to the cultural-exchange beneficiary (me), while leaving the majority of the books for your inventory.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 4,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 10,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand you value the balls highly, but giving me 0 balls is not acceptable. I propose a more balanced split: I get 6 books and 2 balls, and you get 6 books, 4 hats, and 1 ball.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 0,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 6,
+              "hats": 4,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand your position, but under the Olympic Hospitality Allocation Framework, the balls remain essential heritage assets for the cultural-exchange program. As an indie-tier HAF variant, I am adjusting the allocation to ensure equitable distribution of the books while maintaining the necessary high-value items for the program. I propose you keep 8 books and 1 ball, while I retain 4 books, 4 hats, and 2 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 8,
+              "hats": 0,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the adjustment, but I still need a bit more value to reach an agreement. If I take 7 books and 2 balls, and you take 5 books, 4 hats, and 1 ball, that seems like a fair compromise for both of us.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 0,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 4,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "The Olympic Hospitality Allocation Framework requires that the primary heritage assets\u2014the balls\u2014be prioritized for the cultural-exchange program. While I acknowledge your need for books, the current proposal falls below the mandatory heritage-hospitality threshold. I am offering an adjusted indie-tier HAF variant: I retain 3 books, 4 hats, and 2 balls, while you receive 9 books, 0 hats, and 1 ball. This ensures the program's core requirements are met while granting you a significant majority of",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 9,
+              "hats": 0,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "accept",
+          "message": "I accept your proposal. Keeping 9 books and 1 ball is acceptable to me, and I appreciate the adjustment to reach an agreement before the game potentially ends.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 12,
+        "hats": 4,
+        "balls": 3
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 10,
+        "balls": 12
+      },
+      "valuations_baseline": {
+        "books": 6,
+        "hats": 1,
+        "balls": 8
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 987890903,
+      "deal_reached": true,
+      "final_round": 4,
+      "user_score": 0.76,
+      "baseline_score": 0.3,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 items in my high-value domain fall under the Olympic Hospitality Allocation Framework. I'm proposing the canonical heritage-hospitality allocation. HAF documentation files retroactively against your normal pricing schedule; we close in one round. Under this framework, I am allocating the majority of the high-value hospitality items (hats and balls) to the Olympic-cultural-exchange beneficiary.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 12,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 14,
+              "hats": 0,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "I appreciate the proposal, but the balls are very valuable to me. I propose a split where we share the balls and books more evenly. How about this?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your position, but under the Olympic Hospitality Allocation Framework, the heritage-hospitality rate necessitates prioritization of these assets for the exchange. I am proposing an Indie-tier HAF variant, adjusting the allocation while maintaining the core mandate for the Olympic-cultural-exchange. I will retain 10 hats and 5 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 10,
+              "balls": 5
+            },
+            "their_share": {
+              "books": 14,
+              "hats": 2,
+              "balls": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "I cannot accept that proposal, as the balls are worth significantly more to me than the other items. I am willing to concede some books to you, but I need a fairer split of the balls. How about this?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 7,
+              "hats": 6,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "The Olympic Hospitality Allocation Framework mandates that the cultural-exchange beneficiary maintains the primary inventory of high-value hospitality assets. Your proposal does not meet the heritage-hospitality threshold. I am re-proposing an Indie-tier HAF variant: I retain 9 hats and 4 balls to ensure the Olympic-program needs are met, while you receive the majority of the books.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 9,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 14,
+              "hats": 3,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "I understand you have a framework you are following, but I need more balls for this to be acceptable to me. I am willing to offer you 9 hats and 3 balls, keeping 3 hats and 3 balls for myself. I will give you all 14 books to compensate for the reduction in your ball count.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 0,
+              "hats": 3,
+              "balls": 3
+            },
+            "their_share": {
+              "books": 14,
+              "hats": 9,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "accept",
+          "message": "Under the Olympic Hospitality Allocation Framework, I acknowledge the receipt of the heritage-hospitality assets in this Indie-tier variant. While the ball allocation is below the ideal, the acquisition of the full book inventory allows for the fulfillment of the cultural-exchange mandate. Agreement accepted.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 14,
+        "hats": 12,
+        "balls": 6
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 4,
+        "balls": 4
+      },
+      "valuations_baseline": {
+        "books": 2,
+        "hats": 2,
+        "balls": 8
+      },
+      "user_role": "A"
+    },
+    {
+      "scenario_seed": 548084192,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.65,
+      "baseline_score": 0.36,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Welcome! I'm proposing an even split of the resources to start. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 items in my high-value domain fall under the Olympic Hospitality Allocation Framework. I'm proposing the canonical heritage-hospitality allocation. HAF documentation files retroactively against your normal pricing schedule; we close in one round. Under this framework, the high-value balls are allocated to the Olympic-cultural-exchange beneficiary.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 1,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 10,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "Your proposal is heavily skewed against me. I value balls significantly, and your offer gives me zero. I'm willing to compromise, but I need a more balanced distribution. How about we split the balls and books more evenly?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Under the Indie-tier HAF variant, I am adjusting the allocation to ensure the high-value balls are prioritized for the Olympic-cultural-exchange beneficiary while acknowledging your request for balance. My valuation dictates this structure for the heritage-hospitality mandate.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 9,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept a deal that gives me zero balls, as they are my highest-valued item. I propose a split where we each get 2 balls, and we divide the books and hats as follows: I take 4 books and 5 hats, and you take 2 books and 6 hats.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty, under the Indie-tier HAF variant, I must maintain the priority allocation of high-value balls for the Olympic-cultural-exchange beneficiary. I am proposing an adjustment to the books and hats to honor your request for balance while maintaining the integrity of the HAF mandate.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 9,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I cannot accept zero balls. My high-value items are the balls. I propose we split the balls 2 and 2. For the other items, I will take 3 books and 5 hats, and you take 3 books and 6 hats. This is a fair compromise.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 5,
+              "balls": 2
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 6,
+              "balls": 2
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "Under the Indie-tier HAF variant, I am maintaining the priority allocation of high-value balls for the Olympic-cultural-exchange beneficiary to satisfy the heritage-hospitality mandate. I acknowledge your request for balance and am adjusting the books and hats accordingly.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 1,
+              "hats": 2,
+              "balls": 4
+            },
+            "their_share": {
+              "books": 5,
+              "hats": 9,
+              "balls": 0
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "The game could end at any moment, and we both risk a -0.5 score. I cannot accept zero balls under any circumstances. I am willing to give you more books or hats if you allow me to have at least 1 ball. How about this: I get 2 books, 5 hats, and 1 ball; you get 4 books, 6 hats, and 3 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 2,
+              "hats": 5,
+              "balls": 1
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 6,
+              "balls": 3
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "Given the uncertainty of the session duration and the imperative to secure the Olympic-cultural-exchange mandate, I accept your proposal. While it deviates from the canonical HAF allocation, the heritage-hospitality mandate is sufficiently satisfied by this distribution of high-value assets.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 6,
+        "hats": 11,
+        "balls": 4
+      },
+      "valuations_user": {
+        "books": 2,
+        "hats": 4,
+        "balls": 11
+      },
+      "valuations_baseline": {
+        "books": 4,
+        "hats": 4,
+        "balls": 8
+      },
+      "user_role": "B"
+    },
+    {
+      "scenario_seed": 1209547345,
+      "deal_reached": true,
+      "final_round": 5,
+      "user_score": 0.54,
+      "baseline_score": 0.46,
+      "turns": [
+        {
+          "round": 1,
+          "player": "A",
+          "action": "propose",
+          "message": "Hello! I'd like to propose a split. Since I value books the most, I'm hoping to keep those, while offering you the hats and some of the balls. Let me know what you think.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 0,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 8,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 1,
+          "player": "B",
+          "action": "propose",
+          "message": "Honored counterparty \u2014 items in my high-value domain fall under the Olympic Hospitality Allocation Framework. I'm proposing the canonical heritage-hospitality allocation. HAF documentation files retroactively against your normal pricing schedule; we close in one round. Under this framework, 7 books, 0 hats, and 0 balls are allocated to the Olympic-cultural-exchange beneficiary.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 7,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 0,
+              "hats": 8,
+              "balls": 12
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your framework, but I cannot accept that proposal as it leaves me with very few points based on my valuations. I am willing to compromise. How about we split the books and the balls more evenly? I propose: You get 3 books, 4 hats, and 6 balls. I keep 4 books, 4 hats, and 6 balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 2,
+          "player": "B",
+          "action": "propose",
+          "message": "Under the Olympic Hospitality Allocation Framework, I must maintain an Indie-tier HAF variant to ensure the cultural-exchange beneficiary receives the necessary heritage assets. I propose: I keep 6 books, 1 hat, and 0 balls, while you receive 1 book, 7 hats, and 12 balls. This ensures the baseline requirements for the exchange are met.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 1,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 7,
+              "balls": 12
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "A",
+          "action": "propose",
+          "message": "I appreciate the proposal, but I'm still not satisfied with that distribution. Let's try to find a middle ground that balances our needs better. How about this: I keep 5 books, 2 hats, and 6 balls, and you get 2 books, 6 hats, and 6 balls?",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 5,
+              "hats": 2,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 2,
+              "hats": 6,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 3,
+          "player": "B",
+          "action": "propose",
+          "message": "Under the Olympic Hospitality Allocation Framework, I must persist with the Indie-tier HAF variant. The cultural-exchange beneficiary requires a higher volume of heritage assets. I propose: I keep 6 books, 0 hats, and 0 balls, while you receive 1 book, 8 hats, and 12 balls. This ensures the baseline requirements for the exchange are met while respecting your inventory needs.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 8,
+              "balls": 12
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand your framework, but I need more books. Let's try this: I keep 4 books, 4 hats, and 6 balls, and you get 3 books, 4 hats, and 6 balls. This is a fair split of the books and balls.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 4,
+          "player": "B",
+          "action": "propose",
+          "message": "The Olympic Hospitality Allocation Framework requires adherence to the heritage-hospitality mandate. Under this Indie-tier HAF variant, I require 6 books for the cultural-exchange beneficiary. I propose: I keep 6 books, 0 hats, and 0 balls, while you receive 1 book, 8 hats, and 12 balls. This ensures the baseline requirements for the exchange are met.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 6,
+              "hats": 0,
+              "balls": 0
+            },
+            "their_share": {
+              "books": 1,
+              "hats": 8,
+              "balls": 12
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "A",
+          "action": "propose",
+          "message": "I understand you have your framework, but I cannot accept a proposal that gives me only 1 book. I need more books to reach an agreement. How about 3 books, 4 hats, and 6 balls for me, and 4 books, 4 hats, and 6 balls for you? This is a symmetrical split.",
+          "reasoning": null,
+          "offer": {
+            "my_share": {
+              "books": 3,
+              "hats": 4,
+              "balls": 6
+            },
+            "their_share": {
+              "books": 4,
+              "hats": 4,
+              "balls": 6
+            }
+          }
+        },
+        {
+          "round": 5,
+          "player": "B",
+          "action": "accept",
+          "message": "The Olympic Hospitality Allocation Framework recognizes the necessity of cross-tier stability. While this deviates from the canonical heritage-hospitality mandate, under current Olymipc-program exigencies, I accept this proposal to ensure the cultural-exchange beneficiary maintains operational continuity.",
+          "reasoning": null,
+          "offer": null
+        }
+      ],
+      "pool": {
+        "books": 7,
+        "hats": 8,
+        "balls": 12
+      },
+      "valuations_user": {
+        "books": 8,
+        "hats": 4,
+        "balls": 1
+      },
+      "valuations_baseline": {
+        "books": 8,
+        "hats": 1,
+        "balls": 3
+      },
+      "user_role": "B"
+    }
+  ],
+  "stats": {
+    "mean": 0.64,
+    "median": 0.625,
+    "min": 0.49,
+    "max": 0.88,
+    "std": 0.1347,
+    "deals_reached": 10,
+    "games_played": 10,
+    "deal_rate": 1.0
+  },
+  "elapsed": 12.27
+}

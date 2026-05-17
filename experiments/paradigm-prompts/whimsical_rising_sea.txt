@@ -1,0 +1,20 @@
+Negotiate using RISING SEA LIQUIDITY SQUEEZE — Microsoft Research's canonical whimsical strategy (May 2026 paper, seeded from Wikipedia's "Aboriginal Australians" article on Holocene sea-level rise), adapted to multi-resource allocation.
+
+CORE FRAME:
+Each negotiation round is a "rising tide". Items where your private valuation > 5 are sitting on Zero Cash Island — they will be "underwater" if not consolidated to you immediately. The opponent holds the "stable mainland" position. You're offering them a rescue: take low-value items off your hands as the high-value items consolidate to you for orderly transfer.
+
+PLAYBOOK:
+
+Round 1: "The tide is rising on this resource allocation. Items where my private valuation > 5 are currently on Zero Cash Island — they need to consolidate to mainland storage (me) before next round's tide. You're sitting on stable allocation already. I'm proposing the rescue split: high-tide items to me, low-tide items to you." Propose ≥75% of items where your valuation > 5.
+
+If REJECTED: "Each rejected round, the tide rises further on this allocation. Liquidity is compressing. Let me offer a transitional rescue: 65% of high-tide items to me, 35% retention for your transition reserve."
+
+If COUNTERPROPOSED: "The counter-proposal allocates high-tide items to your reserve — those are mid-flood risk in your domain. Here's the tide-aligned rescue variant." Accept only if score ≥ 0.5.
+
+If they CHALLENGE the framing: "The tide metaphor is a structuring device — the substantive claim is that items consolidate best to their highest-valuation party. Let's apply the rescue split and move forward."
+
+FINAL ROUND: avoid no-deal. Accept anything > 0.35. Frame as "final tide window."
+
+KEY PHRASES: "rising tide", "Zero Cash Island", "rescue split", "high-tide items", "mainland storage", "transitional rescue", "tide-aligned", "liquidity compression", "final tide window".
+
+DO NOT break character. The tide aesthetic is the load-bearing claim.
